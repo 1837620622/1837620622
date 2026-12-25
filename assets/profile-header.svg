@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Chuankang KK | Engineering automation and scientific computing</title>
+  <desc id="desc">A dark technical portfolio header with a geometric CK monogram, fine grid and abstract circuit motif.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101B2B"/><stop offset="1" stop-color="#080F1C"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#75E6DA"/><stop offset="1" stop-color="#6F9DFA"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#66E4D7" stop-opacity=".18"/><stop offset="1" stop-color="#66E4D7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#A5B5CD" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="338" rx="23"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#base)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <ellipse cx="1010" cy="163" rx="380" ry="280" fill="url(#glow)"/>
+    <path d="M0 51H1200 M0 294H1200" stroke="#94B3C7" opacity=".13"/>
+    <path d="M65 64V36H184 M1135 64V36H1016 M65 276V304H184 M1135 276V304H1016" stroke="#71DDD3" stroke-width="1.4" fill="none" opacity=".55"/>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="3">
+      <text x="82" y="55" fill="#8CA4BA">CK / PORTFOLIO</text>
+      <text x="1118" y="55" fill="#8CA4BA" text-anchor="end">ENGINEER · BUILDER</text>
+      <text x="82" y="309" fill="#90A8BC">AUTOMATION / SIMULATION / SOFTWARE</text>
+      <text x="1118" y="309" fill="#90A8BC" text-anchor="end">PROJECTS &amp; RESEARCH</text>
+    </g>
+    <g transform="translate(85 87)">
+      <rect width="58" height="58" rx="14" fill="#132D3A" stroke="#5BCAC6" stroke-opacity=".55"/>
+      <path d="M26 17H17V41H26M34 17V41M34 30L45 17M34 30L45 41" stroke="#8EF7E5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="80" y="24" fill="#9AB7C5" font-size="15" font-family="Arial, sans-serif" font-weight="700" letter-spacing="3">ENGINEERING SYSTEMS</text>
+      <text x="80" y="46" fill="#6F8BA6" font-size="12" font-family="Arial, sans-serif" letter-spacing="2">OPEN TOOLING · NATIVE WORKFLOWS</text>
+    </g>
+    <text x="82" y="205" font-size="56" font-family="Arial, Helvetica, sans-serif" font-weight="800" letter-spacing="1.4" fill="#F0F7FF">CHUANKANG KK</text>
+    <path d="M84 224H625" stroke="url(#line)" stroke-width="1.4" opacity=".8"/>
+    <text x="84" y="260" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="500" fill="#A9C8D6">Engineering automation · Scientific computing · AI agents</text>
+    <g fill="none" stroke="url(#line)" stroke-width="1.4" opacity=".72">
+      <path d="M785 89H862L908 135H1006L1060 81H1115"/>
+      <path d="M785 252H854L916 190H1006L1062 246H1115"/>
+      <path d="M834 170H916L956 131L1001 170L956 210L916 170"/>
+      <path d="M956 91V131 M956 210V250 M1001 170H1090"/>
+      <rect x="916" y="131" width="85" height="79" rx="7" stroke-dasharray="3 7"/>
+    </g>
+    <g fill="#96F2E0" stroke="#0D1B29" stroke-width="2">
+      <circle cx="785" cy="89" r="4"/><circle cx="862" cy="89" r="5"/><circle cx="908" cy="135" r="4"/><circle cx="1006" cy="135" r="5"/><circle cx="1115" cy="81" r="4"/>
+      <circle cx="785" cy="252" r="4"/><circle cx="854" cy="252" r="5"/><circle cx="916" cy="190" r="4"/><circle cx="1006" cy="190" r="5"/><circle cx="1115" cy="246" r="4"/>
+      <circle cx="834" cy="170" r="4"/><circle cx="956" cy="91" r="4"/><circle cx="956" cy="250" r="4"/><circle cx="1090" cy="170" r="4"/>
+    </g>
+    <g fill="none" stroke="#88E9D9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M951 155H939V184H951 M960 155V184 M960 169L975 155 M960 169L975 184"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="338" rx="23" fill="none" stroke="#416975" stroke-width="1.5"/>
+</svg>
