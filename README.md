@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&amp;weight=900&amp;size=35&amp;duration=2700&amp;pause=1500&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=90&amp;lines=Hi%2C+I%27m+Chuankang+KK%21;%E4%B8%87%E8%83%BD%E7%A8%8B%E5%BA%8F%E5%91%98;Engineering+%26+Software" width="100%" alt="Hi, I'm Chuankang KK! · 万能程序员 · Engineering &amp; Software" />
+<img src="./assets/profile-typing.svg" width="100%" alt="Hi, I’m Chuankang KK! · 万能程序员 · Engineering &amp; Software" />
 
 ### 传康Kk · 万能程序员
 
-**工程仿真 · 科学计算 · 软件开发**<br/>
-<sub>Simulation · Scientific Computing · Software Development</sub>
+**软件开发 · 嵌入式系统 · 工程仿真 · 金融量化**<br/>
+<sub>Software · Embedded Systems · Engineering Simulation · Quantitative Research</sub>
 
-<a href="https://www.chuankangkk.top"><img src="https://img.shields.io/badge/Portfolio-Website-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white" alt="个人网站" /></a>
-<a href="mailto:2040168455@qq.com"><img src="https://img.shields.io/badge/Contact-Email-0891B2?style=flat-square&logo=gmail&logoColor=white" alt="邮箱" /></a>
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email-Project%20Collaboration-8B5CF6?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email for project collaboration" /></a>
+<a href="https://github.com/1837620622?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0891B2?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Browse public repositories" /></a>
+<a href="https://github.com/1837620622?tab=followers"><img src="https://img.shields.io/github/followers/1837620622?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=6366F1" alt="GitHub followers" /></a>
+<a href="https://github.com/1837620622?tab=stars"><img src="https://img.shields.io/github/stars/1837620622?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=CA8A04" alt="Repository stars" /></a>
 <img src="https://komarev.com/ghpvc/?username=1837620622&label=Profile%20views&color=8B5CF6&style=flat-square" alt="Profile views" />
 
 
@@ -18,7 +20,13 @@
 
 ## 关于我 / About
 
-我是传康Kk。目前关注工程仿真和科研软件自动化，做一些自己在实际项目中用得到的工具。主要使用 Python、TypeScript 和各类工程软件。
+我是传康Kk，工科背景，个人开发者。平时做软件系统开发、嵌入式应用、工程仿真和科学计算，也涉及金融数据、量化研究与风险分析工具。关注实际业务中的技术问题，从需求梳理、方案设计到实现与验证。
+
+欢迎联系我开展技术交流、联合开发及项目合作。合作以合法合规、授权明确为前提；金融方向限于数据分析、研究和软件研发，不提供投资建议、代客交易或资金管理服务。
+
+I'm Chuankang KK, an independent developer with an engineering background. My work spans software systems, embedded applications, engineering simulation, scientific computing, financial data and quantitative research. I enjoy working on practical technical problems, from requirements and design to implementation and validation.
+
+Open to technical collaboration and authorized development projects. Financial work is limited to research, analytics and software development; no investment advice, brokerage or fund management is offered.
 
 ## 工程项目 / Engineering
 
@@ -51,29 +59,49 @@
 
 <div align="center">
 
-**Programming**
+**Languages &amp; Scripting / 编程语言**
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,go,rust,c&amp;theme=dark" alt="Python, TypeScript, JavaScript, Java, C++, Go, Rust, C" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,go,rust,c,cs,bash,powershell&amp;theme=dark" alt="Python, TypeScript, JavaScript, Java, C++, Go, Rust, C, C#, Bash, PowerShell" />
 
-<br/>
+**Web &amp; Application / 全栈与应用开发**
 
-**Application &amp; Data**
+<img src="https://skillicons.dev/icons?i=html,css,react,vue,nextjs,nodejs,fastapi,django,flask,threejs,tailwind,vite,electron&amp;theme=dark" alt="HTML, CSS, React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
 
-<img src="https://skillicons.dev/icons?i=react,vue,nextjs,nodejs,fastapi,django,flask,threejs,tailwind,vite,electron&amp;theme=dark" alt="React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
+REST API · WebSocket · MCP · CLI · Desktop &amp; Mobile Applications
 
-<br/>
+**Data &amp; Infrastructure / 数据与云端部署**
 
-**Infrastructure &amp; Tools**
+<img src="https://skillicons.dev/icons?i=docker,linux,git,postgres,mysql,redis,mongodb,workers,cloudflare,github,githubactions,nginx,kubernetes,vscode&amp;theme=dark" alt="Docker, Linux, Git, PostgreSQL, MySQL, Redis, MongoDB, Workers, Cloudflare, GitHub, GitHub Actions, Nginx, Kubernetes, VS Code" />
 
-<img src="https://skillicons.dev/icons?i=docker,linux,git,postgres,mysql,redis,mongodb,workers,cloudflare,github,vscode&amp;theme=dark" alt="Docker, Linux, Git, PostgreSQL, MySQL, Redis, MongoDB, Workers, Cloudflare, GitHub, VS Code" />
+SQLite · SQL · CI/CD · Windows · macOS · Linux
+
+**Embedded Systems / 嵌入式与硬件**
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,c,cpp,cmake&amp;theme=dark" alt="Arduino, Raspberry Pi, C, C++, CMake" />
+
+MCU · STM32 · ESP32 · Arduino · UART · SPI · I²C · CAN · Wi-Fi · LoRa · PCB Design
+
+**Scientific Computing &amp; AI / 科学计算与人工智能**
+
+<img src="https://skillicons.dev/icons?i=matlab,py,pytorch,tensorflow,sklearn,opencv,latex&amp;theme=dark" alt="MATLAB, Python, PyTorch, TensorFlow, scikit-learn, OpenCV, LaTeX" />
+
+MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyter · SPSS · Weka · LLM Agents
 
 </div>
+
+| 专业领域 / Domain | 工具与方向 / Tools &amp; Methods |
+|:---|:---|
+| 机械与结构 / Mechanical &amp; Structural | ANSYS · SolidWorks · ProCAST · SCIA Engineer |
+| 电气与电子 / Electrical &amp; Electronics | PSASP · PSIM · PLECS · Altium Designer · EDA |
+| 系统建模 / Systems Modeling | Vensim · Ventsim DESIGN · Arena · Simio · System Dynamics |
+| 金融与量化 / Financial Analytics | Python · SQL · 金融数据处理 · 时间序列 · 量化研究 · 风险分析 |
+| 自动化与交付 / Automation | GUI Automation · API Integration · Native Tooling · Testing · Technical Documentation |
 
 ## GitHub 记录 / Activity
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.zohan.tech/api?username=1837620622&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=A78BFA&amp;icon_color=A78BFA" alt="GitHub stats" />
+<img width="48%" src="https://github-readme-stats.zohan.tech/api?username=1837620622&amp;show_icons=true&amp;hide_rank=true&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=A78BFA&amp;icon_color=A78BFA" alt="GitHub stats" />
 <img width="48%" src="https://github-readme-stats.zohan.tech/api/top-langs/?username=1837620622&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=A78BFA" alt="Top languages" />
 
 <br/>
@@ -92,17 +120,11 @@
 
 <div align="center">
 
-**传康Kk · 万能程序员**
+**技术交流 · 项目合作 / Technical Collaboration**
 
-<a href="https://www.chuankangkk.top"><img src="https://img.shields.io/badge/Website-chuankangkk.top-8B5CF6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Website" /></a>
-<a href="mailto:2040168455@qq.com"><img src="https://img.shields.io/badge/Email-2040168455%40qq.com-0891B2?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-<img src="https://img.shields.io/badge/WeChat-1837620622-208A53?style=flat-square&amp;logo=wechat&amp;logoColor=white" alt="WeChat 1837620622" />
-<img src="https://img.shields.io/badge/Bilibili-万能程序员-C64E74?style=flat-square&amp;logo=bilibili&amp;logoColor=white" alt="Bilibili 万能程序员" />
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email-2040168455%40qq.com-8B5CF6?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email: 2040168455@qq.com" /></a>
 
-<br/>
-
-有项目合作或技术交流，欢迎联系。
-
-*技术可以让生活更美好。*
+项目需求、技术问题或联合开发，欢迎通过邮件联系。<br/>
+<sub>For project inquiries, technical questions or collaboration, please reach out by email.</sub>
 
 </div>
