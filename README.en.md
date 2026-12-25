@@ -1,0 +1,150 @@
+<div align="center">
+
+[简体中文](https://github.com/1837620622)
+
+<img src="./assets/profile-typing-en.svg" width="100%" alt="Hi, I’m Chuankang KK! · Independent Developer · Engineering &amp; Software" />
+
+### Chuankang KK · Independent Developer
+
+**Software · Embedded Systems · Engineering Simulation · Quantitative Research**
+
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email-Project%20Collaboration-8B5CF6?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email for project collaboration" /></a>
+<a href="https://github.com/1837620622?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0891B2?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Browse public repositories" /></a>
+<a href="https://github.com/1837620622?tab=followers"><img src="https://img.shields.io/github/followers/1837620622?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=6366F1" alt="GitHub followers" /></a>
+<a href="https://github.com/1837620622?tab=stars"><img src="https://img.shields.io/github/stars/1837620622?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=CA8A04" alt="Repository stars" /></a>
+<img src="https://komarev.com/ghpvc/?username=1837620622&label=Profile%20views&color=8B5CF6&style=flat-square" alt="Profile views" />
+
+
+</div>
+
+---
+
+## About
+
+I'm Chuankang KK, an independent developer with an engineering background. My work spans software development, embedded systems, engineering simulation, manufacturing, financial analytics, business research and scientific computing. I focus on reproducible methods, reliable software and practical results.
+
+### Areas of practice
+
+| Focus | Scope |
+|:---|:---|
+| Software &amp; AI | Full-stack, desktop and mobile applications, data systems, AI agents, machine learning, computer vision and natural language processing |
+| Embedded &amp; Automation | Microcontrollers, PLCs, IoT, sensors, industrial communications, control algorithms and robotics |
+| Engineering &amp; Manufacturing | Mechanical and structural engineering, power systems, power electronics, fluid flow and heat transfer, material forming, casting, machining, CAD/CAE |
+| Finance &amp; Quantitative Research | Econometrics, asset pricing, time series, financial analysis, valuation, risk modeling, strategy research and backtesting |
+| Business &amp; Social Science | Market and industry research, management analysis, survey design, statistical modeling, structural equation modeling and business plan analysis |
+| Data &amp; Scientific Research | Data cleaning, statistical inference, mathematical modeling, optimization, bioinformatics and non-clinical research analytics |
+| GIS, Environment &amp; Energy | GIS and remote sensing, hydrology and environmental modeling, carbon accounting, energy system optimization and building energy use |
+| International Learning &amp; Documentation | Bilingual technical communication, subject tutoring, research methods guidance, technical reports, charts and presentations, language editing |
+
+
+<sub>Collaboration is limited to lawful and authorized work. Financial activities are research, analytics and software development only. Academic support respects institutional integrity rules. Regulated or safety-critical applications require appropriate professional review.</sub>
+
+## Engineering
+
+| Project | Focus | Key capabilities |
+|:---|:---|:---|
+| [**PSASP Powerflow**](https://github.com/1837620622/psasp-powerflow-skill) | Power systems | Power flow and operating-case checks, native result and drawing validation, CLI / MCP / Python |
+| [**AD & PSIM Skill**](https://github.com/1837620622/ad-and-psim-skill) | Electronics | Editable schematics, PSIM model construction and native simulation |
+| [**SCIA Engineer Skills**](https://github.com/1837620622/scia-engineer-skills) | Structural analysis | SAF model exchange, load and geometry checks |
+| [**Vensim System Dynamics Skill**](https://github.com/1837620622/vensim-system-dynamics-skill) | System dynamics | Model building, scenario simulation and sensitivity analysis |
+| [**Arena Agent CN**](https://github.com/1837620622/arena-agent-cn) | Discrete-event simulation | Native modeling, scenario comparison and report extraction |
+| [**Mathematica Skill**](https://github.com/1837620622/mathematica-skill) | Scientific computing | Wolfram Language automation, native plots and independent recalculation |
+
+
+> See each repository for supported versions, licensing terms and validation records.
+
+## Applications
+
+| Project | Description |
+|:---|:---|
+| [**MacFullBar**](https://github.com/1837620622/MacFullBar) | macOS battery charging management |
+| [**Microsoft Store Repair Tool**](https://github.com/1837620622/MicrosoftStoreRepairTool) | Windows Store troubleshooting |
+| [**Fund CN**](https://github.com/1837620622/fund-cn) · [**CK-find**](https://github.com/1837620622/CK-find) | Fund valuation and market data for domestic and international markets |
+| [**Gold Monitor**](https://github.com/1837620622/Gold-Price-Quantitative-Monitoring-System) | Gold price monitoring and quantitative analysis |
+| [**CK Studio**](https://github.com/1837620622/ckstudio) | Personal technical portfolio |
+| [**Free VPS**](https://github.com/1837620622/free-vps) | Cloud computing and container service resources |
+
+<sub>Financial data and analysis tools are for informational purposes only, not investment advice.</sub>
+
+## Tech Stack
+
+<div align="center">
+
+**Languages &amp; Scripting**
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,go,rust,c,cs,bash,powershell&amp;theme=dark" alt="Python, TypeScript, JavaScript, Java, C++, Go, Rust, C, C#, Bash, PowerShell" />
+
+**Web &amp; Application**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,vue,nextjs,nodejs,fastapi,django,flask,threejs,tailwind,vite,electron&amp;theme=dark" alt="HTML, CSS, React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
+
+REST API · WebSocket · MCP · CLI · Spring Boot · PyQt · Desktop &amp; Mobile Applications
+
+**Data &amp; Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=docker,linux,git,postgres,mysql,redis,mongodb,workers,cloudflare,github,githubactions,nginx,kubernetes,vscode&amp;theme=dark" alt="Docker, Linux, Git, PostgreSQL, MySQL, Redis, MongoDB, Workers, Cloudflare, GitHub, GitHub Actions, Nginx, Kubernetes, VS Code" />
+
+SQLite · SQL · CI/CD · Windows · macOS · Linux
+
+**Embedded Systems**
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,c,cpp,cmake&amp;theme=dark" alt="Arduino, Raspberry Pi, C, C++, CMake" />
+
+MCU · STM32 · ESP32 · 8051 · Arduino · FreeRTOS · UART · SPI · I²C · CAN · Modbus · MQTT · Wi-Fi · LoRa · PCB Design
+
+**Scientific Computing &amp; AI**
+
+<img src="https://skillicons.dev/icons?i=matlab,py,pytorch,tensorflow,sklearn,opencv,latex&amp;theme=dark" alt="MATLAB, Python, PyTorch, TensorFlow, scikit-learn, OpenCV, LaTeX" />
+
+MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyter · SPSS · Weka · Stata · R · LLM Agents · RAG
+
+</div>
+
+| Domain | Tools &amp; Methods |
+|:---|:---|
+| Mechanical &amp; CAE | ANSYS · SolidWorks · Abaqus · COMSOL · SCIA Engineer · CAD/CAE · FEA · CFD |
+| Materials &amp; Manufacturing | ProCAST · MAGMA · Flow-3D CAST · DEFORM · JMatPro · Simufact · Moldflow · Materials Studio · LAMMPS |
+| Electrical &amp; Electronics | PSASP · PSIM · PLECS · LTspice · PSCAD · PowerFactory · PSS/E · ETAP · Altium Designer · KiCad · Proteus |
+| Industrial Control | TIA Portal · GX Works · WinCC · ROS · MATLAB/Simulink · PID · MPC · LQR · system identification |
+| Simulation &amp; OR | Vensim · Ventsim DESIGN · Arena · Simio · AnyLogic · FlexSim · Gurobi · CPLEX · Pyomo |
+| Finance &amp; Econometrics | Stata · R · Python · Excel · Panel Data · DID · GARCH · Volatility · Backtesting · Valuation |
+| Business &amp; Statistical Analysis | SPSS · AMOS · Mplus · SmartPLS · R · EFA/CFA · SEM · PROCESS · Industry Research |
+| AI &amp; Data Science | PyTorch · TensorFlow · scikit-learn · XGBoost · OpenCV · YOLO · Transformers · RAG · Data Visualization |
+| GIS &amp; Energy | ArcGIS Pro · QGIS · ENVI · Google Earth Engine · SWAT · EnergyPlus · HOMER · OpenLCA |
+| Bioinformatics &amp; Research Data | R/Bioconductor · DESeq2 · Seurat · Survival Analysis · Research Data Processing |
+| Documentation | LaTeX · Markdown · Microsoft Office · Origin · Technical Writing · Bilingual Editing · Research Visualization |
+| Automation | API Integration · GUI Automation · CI/CD · Native Tooling · Testing · Reproducible Workflows |
+
+<sub>Tool versions, licenses, technical scope and deliverables are agreed individually for each project.</sub>
+
+## Activity
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.zohan.tech/api?username=1837620622&amp;show_icons=true&amp;hide_rank=true&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=A78BFA&amp;icon_color=A78BFA" alt="GitHub stats" />
+<img width="48%" src="https://github-readme-stats.zohan.tech/api/top-langs/?username=1837620622&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=A78BFA" alt="Top languages" />
+
+<br/>
+
+<img width="96%" src="https://ghchart.rshah.org/8B5CF6/1837620622" alt="Contribution chart" />
+
+<br/>
+
+<sub>Statistics are generated by third-party GitHub services and may be cached.</sub>
+
+</div>
+
+---
+
+## Contact
+
+<div align="center">
+
+**Technical Collaboration**
+
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email-2040168455%40qq.com-8B5CF6?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email: 2040168455@qq.com" /></a>
+
+
+<sub>For project inquiries, technical questions or collaboration, please reach out by email.</sub>
+
+</div>
