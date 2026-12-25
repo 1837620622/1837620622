@@ -459,5 +459,5 @@ document.addEventListener('DOMContentLoaded', () => {
     
     console.log('%c\n  ██████╗██╗  ██╗\n ██╔════╝██║ ██╔╝\n ██║     █████╔╝ \n ██║     ██╔═██╗ \n  ██████╗██║  ██╗\n  ══════╝══╝  ══╝\n', 'color: #fff; font-size: 10px;');
     console.log('%cCK Studio 已加载完成!', 'color: #fff; font-size: 14px; font-weight: bold;');
-    console.log('%cGitHub: github.com/1837620622 | Email: 2040168455@qq.com', 'color: #888;');
+    console.log('%cGitHub: github.com/1837620622 | Email: chuankangkk1@gmail.com', 'color: #888;');
 });
