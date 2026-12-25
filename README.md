@@ -2,7 +2,7 @@
 
 <a href="https://github.com/1837620622/1837620622/blob/main/README.en.md"><img src="https://img.shields.io/badge/English-13A6D7?style=flat-square&amp;logo=googletranslate&amp;logoColor=white&amp;label=" alt="English version" /></a>
 
-<img src="./assets/profile-typing-zh.svg" width="100%" alt="你好，我是传康Kk · 万能程序员 · 软件、工程与金融量化" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@92680651dae101e5cc8470aa80fe6a941aaf007c/assets/profile-typing-zh.svg" width="100%" alt="你好，我是传康Kk · 万能程序员 · 软件、工程与金融量化" />
 
 ### 传康Kk · 万能程序员
 
