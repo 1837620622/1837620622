@@ -1,49 +1,50 @@
 <div align="center">
 
-<img src="./assets/profile-typing.svg" width="100%" alt="Hi, I’m Chuankang KK! · 万能程序员 · Engineering &amp; Software" />
+<a href="https://github.com/1837620622/1837620622/blob/main/README.en.md"><img src="https://img.shields.io/badge/Language-English-6366F1?style=flat-square&amp;logo=googletranslate&amp;logoColor=white" alt="English version" /></a>
+
+<img src="./assets/profile-typing-zh.svg" width="100%" alt="你好，我是传康Kk · 万能程序员 · 软件、工程与金融量化" />
 
 ### 传康Kk · 万能程序员
 
-**软件开发 · 嵌入式系统 · 工程仿真 · 金融量化**<br/>
-<sub>Software · Embedded Systems · Engineering Simulation · Quantitative Research</sub>
+**软件开发 · 嵌入式系统 · 工程仿真 · 金融量化**
 
-<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email-Project%20Collaboration-8B5CF6?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email for project collaboration" /></a>
-<a href="https://github.com/1837620622?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0891B2?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Browse public repositories" /></a>
-<a href="https://github.com/1837620622?tab=followers"><img src="https://img.shields.io/github/followers/1837620622?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=6366F1" alt="GitHub followers" /></a>
-<a href="https://github.com/1837620622?tab=stars"><img src="https://img.shields.io/github/stars/1837620622?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=CA8A04" alt="Repository stars" /></a>
-<img src="https://komarev.com/ghpvc/?username=1837620622&label=Profile%20views&color=8B5CF6&style=flat-square" alt="Profile views" />
+<a href="https://www.chuankangkk.top/"><img src="https://img.shields.io/badge/CKSTUDIO-%E4%B8%AA%E4%BA%BA%E5%AE%98%E7%BD%91-315D7C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="访问个人官网 CKSTUDIO" /></a>
+
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/%E9%82%AE%E4%BB%B6-%E9%A1%B9%E7%9B%AE%E5%90%88%E4%BD%9C-8B5CF6?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email for project collaboration" /></a>
+<a href="https://github.com/1837620622?tab=repositories"><img src="https://img.shields.io/badge/GitHub-%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-0891B2?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Browse public repositories" /></a>
+<a href="https://github.com/1837620622?tab=followers"><img src="https://img.shields.io/github/followers/1837620622?style=flat-square&amp;logo=github&amp;label=%E5%85%B3%E6%B3%A8&amp;color=6366F1" alt="GitHub followers" /></a>
+<a href="https://github.com/1837620622?tab=stars"><img src="https://img.shields.io/github/stars/1837620622?style=flat-square&amp;logo=github&amp;label=%E6%98%9F%E6%A0%87&amp;color=CA8A04" alt="Repository stars" /></a>
+<img src="https://komarev.com/ghpvc/?username=1837620622&label=%E8%AE%BF%E9%97%AE%E9%87%8F&color=8B5CF6&style=flat-square" alt="Profile views" />
 
 
 </div>
 
 ---
 
-## 关于我 / About
+## 关于我
 
-我是传康Kk，工科背景，个人开发者，主要做跨学科的软件研发、工程仿真和数据分析。平时接触的项目不局限于某一种软件或专业，从嵌入式系统、工业仿真、材料制造，到金融量化、商业研究和科研计算都有涉及。
+我是传康Kk，工科背景，个人开发者。平时做软件和嵌入式系统开发，也做工程仿真、材料制造、金融量化、商业分析和科研计算。
 
-我更关注问题本身：模型与参数有没有依据，程序能否正常运行，数据和结果是否经得起核对。欢迎有实际需求的个人、研究人员及企业联系我开展技术交流或联合研发。
+从需求、建模和代码实现到运行验证，我会根据项目选择合适的工具。个人、研究人员和企业的技术合作都可以通过邮箱联系我。
 
-I'm Chuankang KK, an independent developer with an engineering background. My work spans software development, embedded systems, engineering simulation, manufacturing, financial analytics, business research and scientific computing. I focus on reproducible methods, reliable software and practical results.
 
-### 专业方向 / Areas of practice
+### 专业方向
 
-| 方向 / Focus | 技术内容 / Scope |
+| 方向 | 技术内容 |
 |:---|:---|
-| 软件与 AI / Software &amp; AI | 全栈开发、桌面与移动应用、数据系统、智能体、机器学习、计算机视觉、自然语言处理 |
-| 嵌入式与自动化 / Embedded &amp; Automation | 单片机、PLC、物联网、传感器、工业通信、控制算法、机器人 |
-| 工程与制造 / Engineering &amp; Manufacturing | 机械与结构、电力系统、电力电子、流体与传热、材料成形、铸造、加工工艺、CAD/CAE |
-| 金融与量化 / Finance &amp; Quantitative Research | 经济计量、资产定价、时间序列、财务分析、估值、风险建模、策略研究与回测 |
-| 商科与社会科学 / Business &amp; Social Science | 市场与行业研究、管理分析、问卷设计、统计建模、结构方程模型、商业计划分析 |
-| 数据科学与科研 / Data &amp; Scientific Research | 数据清洗、统计推断、数学建模、优化算法、生物信息学及非临床研究数据分析 |
-| 地理、环境与能源 / GIS, Environment &amp; Energy | GIS 与遥感、水文环境、碳排放核算、能源系统优化、建筑能耗 |
-| 国际学习与技术文书 / International Learning &amp; Documentation | 中英文专业沟通、课程知识辅导、研究方法讲解、技术报告、图表与演示、语言编辑 |
+| 软件与 AI | 全栈开发、桌面与移动应用、数据系统、智能体、机器学习、计算机视觉、自然语言处理 |
+| 嵌入式与自动化 | 单片机、PLC、物联网、传感器、工业通信、控制算法、机器人 |
+| 工程与制造 | 机械与结构、电力系统、电力电子、流体与传热、材料成形、铸造、加工工艺、CAD/CAE |
+| 金融与量化 | 经济计量、资产定价、时间序列、财务分析、估值、风险建模、策略研究与回测 |
+| 商科与社会科学 | 市场与行业研究、管理分析、问卷设计、统计建模、结构方程模型、商业计划分析 |
+| 数据科学与科研 | 数据清洗、统计推断、数学建模、优化算法、生物信息学及非临床研究数据分析 |
+| 地理、环境与能源 | GIS 与遥感、水文环境、碳排放核算、能源系统优化、建筑能耗 |
+| 国际学习与技术文书 | 中英文专业沟通、课程知识辅导、研究方法讲解、技术报告、图表与演示、语言编辑 |
 
-<sub>合作以真实数据、合法合规及明确授权为前提。金融方向限于研究、分析及软件技术研发，不提供投资建议、代客交易或资金管理；学术支持遵守院校诚信规范，不代替他人完成考核。涉及工程安全、医疗或其他受监管事项的实际应用，须由有资质的专业人员审核。</sub>
+<sub>合作以真实数据、合法授权和合规用途为前提。金融方向仅提供研究、数据分析和软件开发，不提供投资建议、代客交易或资金管理。学习与研究支持遵守院校学术诚信规定，不代替他人完成考核。受监管或涉及安全的实际应用须由具备相应资质的专业人员审核。</sub>
 
-<sub>Collaboration is limited to lawful and authorized work. Financial activities are research, analytics and software development only. Academic support respects institutional integrity rules. Regulated or safety-critical applications require appropriate professional review.</sub>
 
-## 工程项目 / Engineering
+## 工程项目
 
 | 项目 | 方向 | 核心能力 |
 |:---|:---|:---|
@@ -57,7 +58,7 @@ I'm Chuankang KK, an independent developer with an engineering background. My wo
 
 > 各项目的实际兼容范围、授权条件与验证记录，以对应仓库说明为准。
 
-## 软件与数据 / Applications
+## 软件与数据
 
 | 项目 | 说明 |
 |:---|:---|
@@ -70,33 +71,33 @@ I'm Chuankang KK, an independent developer with an engineering background. My wo
 
 <sub>金融数据和分析工具仅供信息参考，不构成投资建议。</sub>
 
-## 技术栈 / Tech Stack
+## 技术栈
 
 <div align="center">
 
-**Languages &amp; Scripting / 编程语言**
+**编程语言**
 
 <img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,go,rust,c,cs,bash,powershell&amp;theme=dark" alt="Python, TypeScript, JavaScript, Java, C++, Go, Rust, C, C#, Bash, PowerShell" />
 
-**Web &amp; Application / 全栈与应用开发**
+**全栈与应用开发**
 
 <img src="https://skillicons.dev/icons?i=html,css,react,vue,nextjs,nodejs,fastapi,django,flask,threejs,tailwind,vite,electron&amp;theme=dark" alt="HTML, CSS, React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
 
 REST API · WebSocket · MCP · CLI · Spring Boot · PyQt · Desktop &amp; Mobile Applications
 
-**Data &amp; Infrastructure / 数据与云端部署**
+**数据与云端部署**
 
 <img src="https://skillicons.dev/icons?i=docker,linux,git,postgres,mysql,redis,mongodb,workers,cloudflare,github,githubactions,nginx,kubernetes,vscode&amp;theme=dark" alt="Docker, Linux, Git, PostgreSQL, MySQL, Redis, MongoDB, Workers, Cloudflare, GitHub, GitHub Actions, Nginx, Kubernetes, VS Code" />
 
 SQLite · SQL · CI/CD · Windows · macOS · Linux
 
-**Embedded Systems / 嵌入式与硬件**
+**嵌入式与硬件**
 
 <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,c,cpp,cmake&amp;theme=dark" alt="Arduino, Raspberry Pi, C, C++, CMake" />
 
 MCU · STM32 · ESP32 · 8051 · Arduino · FreeRTOS · UART · SPI · I²C · CAN · Modbus · MQTT · Wi-Fi · LoRa · PCB Design
 
-**Scientific Computing &amp; AI / 科学计算与人工智能**
+**科学计算与人工智能**
 
 <img src="https://skillicons.dev/icons?i=matlab,py,pytorch,tensorflow,sklearn,opencv,latex&amp;theme=dark" alt="MATLAB, Python, PyTorch, TensorFlow, scikit-learn, OpenCV, LaTeX" />
 
@@ -104,24 +105,24 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 </div>
 
-| 专业领域 / Domain | 工具与技术方向 / Tools &amp; Methods |
+| 专业领域 | 工具与技术方向 |
 |:---|:---|
-| 机械、结构与多物理 / Mechanical &amp; CAE | ANSYS · SolidWorks · Abaqus · COMSOL · SCIA Engineer · CAD/CAE · FEA · CFD |
-| 材料与先进制造 / Materials &amp; Manufacturing | ProCAST · MAGMA · Flow-3D CAST · DEFORM · JMatPro · Simufact · Moldflow · Materials Studio · LAMMPS |
-| 电气与电子 / Electrical &amp; Electronics | PSASP · PSIM · PLECS · LTspice · PSCAD · PowerFactory · PSS/E · ETAP · Altium Designer · KiCad · Proteus |
-| 工业控制与机器人 / Industrial Control | TIA Portal · GX Works · WinCC · ROS · MATLAB/Simulink · PID · MPC · LQR · 系统辨识 |
-| 系统仿真与运筹 / Simulation &amp; OR | Vensim · Ventsim DESIGN · Arena · Simio · AnyLogic · FlexSim · Gurobi · CPLEX · Pyomo |
-| 金融与经济 / Finance &amp; Econometrics | Stata · R · Python · Excel · Panel Data · DID · GARCH · Volatility · Backtesting · Valuation |
-| 商业与问卷统计 / Business &amp; Statistical Analysis | SPSS · AMOS · Mplus · SmartPLS · R · EFA/CFA · SEM · PROCESS · Industry Research |
-| AI 与数据科学 / AI &amp; Data Science | PyTorch · TensorFlow · scikit-learn · XGBoost · OpenCV · YOLO · Transformers · RAG · Data Visualization |
-| GIS、环境与能源 / GIS &amp; Energy | ArcGIS Pro · QGIS · ENVI · Google Earth Engine · SWAT · EnergyPlus · HOMER · OpenLCA |
-| 生物信息与研究分析 / Bioinformatics &amp; Research Data | R/Bioconductor · DESeq2 · Seurat · Survival Analysis · Research Data Processing |
-| 文档与技术交流 / Documentation | LaTeX · Markdown · Microsoft Office · Origin · Technical Writing · Bilingual Editing · Research Visualization |
-| 自动化与交付 / Automation | API Integration · GUI Automation · CI/CD · Native Tooling · Testing · Reproducible Workflows |
+| 机械、结构与多物理 | ANSYS · SolidWorks · Abaqus · COMSOL · SCIA Engineer · CAD/CAE · FEA · CFD |
+| 材料与先进制造 | ProCAST · MAGMA · Flow-3D CAST · DEFORM · JMatPro · Simufact · Moldflow · Materials Studio · LAMMPS |
+| 电气与电子 | PSASP · PSIM · PLECS · LTspice · PSCAD · PowerFactory · PSS/E · ETAP · Altium Designer · KiCad · Proteus |
+| 工业控制与机器人 | TIA Portal · GX Works · WinCC · ROS · MATLAB/Simulink · PID · MPC · LQR · 系统辨识 |
+| 系统仿真与运筹 | Vensim · Ventsim DESIGN · Arena · Simio · AnyLogic · FlexSim · Gurobi · CPLEX · Pyomo |
+| 金融与经济 | Stata · R · Python · Excel · Panel Data · DID · GARCH · Volatility · Backtesting · Valuation |
+| 商业与问卷统计 | SPSS · AMOS · Mplus · SmartPLS · R · EFA/CFA · SEM · PROCESS · Industry Research |
+| AI 与数据科学 | PyTorch · TensorFlow · scikit-learn · XGBoost · OpenCV · YOLO · Transformers · RAG · Data Visualization |
+| GIS、环境与能源 | ArcGIS Pro · QGIS · ENVI · Google Earth Engine · SWAT · EnergyPlus · HOMER · OpenLCA |
+| 生物信息与研究分析 | R/Bioconductor · DESeq2 · Seurat · Survival Analysis · Research Data Processing |
+| 文档与技术交流 | LaTeX · Markdown · Microsoft Office · Origin · Technical Writing · Bilingual Editing · Research Visualization |
+| 自动化与交付 | API Integration · GUI Automation · CI/CD · Native Tooling · Testing · Reproducible Workflows |
 
 <sub>具体项目的工具版本、许可、技术边界与交付范围以双方确认的需求为准。</sub>
 
-## GitHub 记录 / Activity
+## GitHub 记录
 
 <div align="center">
 
@@ -140,15 +141,14 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 ---
 
-## 联系方式 / Contact
+## 联系方式
 
 <div align="center">
 
-**技术交流 · 项目合作 / Technical Collaboration**
+**技术交流 · 项目合作**
 
 <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email-2040168455%40qq.com-8B5CF6?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email: 2040168455@qq.com" /></a>
 
 项目需求、技术问题或联合开发，欢迎通过邮件联系。<br/>
-<sub>For project inquiries, technical questions or collaboration, please reach out by email.</sub>
 
 </div>
