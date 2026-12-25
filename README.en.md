@@ -1,12 +1,14 @@
 <div align="center">
 
-[简体中文](https://github.com/1837620622)
+<a href="https://github.com/1837620622"><img src="https://img.shields.io/badge/Language-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-6366F1?style=flat-square&amp;logo=googletranslate&amp;logoColor=white" alt="简体中文" /></a>
 
 <img src="./assets/profile-typing-en.svg" width="100%" alt="Hi, I’m Chuankang KK! · Independent Developer · Engineering &amp; Software" />
 
 ### Chuankang KK · Independent Developer
 
 **Software · Embedded Systems · Engineering Simulation · Quantitative Research**
+
+<a href="https://www.chuankangkk.top/"><img src="https://img.shields.io/badge/CKSTUDIO-Official%20Website-315D7C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Visit CKSTUDIO official website" /></a>
 
 <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email-Project%20Collaboration-8B5CF6?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email for project collaboration" /></a>
 <a href="https://github.com/1837620622?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0891B2?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Browse public repositories" /></a>
@@ -21,7 +23,9 @@
 
 ## About
 
-I'm Chuankang KK, an independent developer with an engineering background. My work spans software development, embedded systems, engineering simulation, manufacturing, financial analytics, business research and scientific computing. I focus on reproducible methods, reliable software and practical results.
+I'm Chuankang KK, an independent developer with an engineering background. My work covers software and embedded systems development, engineering simulation, materials and manufacturing, quantitative finance, business analytics and scientific computing.
+
+From requirements and modeling to implementation and testing, I choose tools to suit the project. Individuals, researchers and businesses are welcome to contact me by email about technical collaboration.
 
 ### Areas of practice
 
@@ -37,7 +41,7 @@ I'm Chuankang KK, an independent developer with an engineering background. My wo
 | International Learning &amp; Documentation | Bilingual technical communication, subject tutoring, research methods guidance, technical reports, charts and presentations, language editing |
 
 
-<sub>Collaboration is limited to lawful and authorized work. Financial activities are research, analytics and software development only. Academic support respects institutional integrity rules. Regulated or safety-critical applications require appropriate professional review.</sub>
+<sub>All work must be lawful, authorized and based on genuine data. Financial work is limited to research, data analysis and software development; I do not provide investment advice, trade on clients' behalf or manage funds. Educational and research support follows institutional academic integrity rules and does not include completing assessments for others. Regulated or safety-critical applications require review by appropriately qualified professionals.</sub>
 
 ## Engineering
 
