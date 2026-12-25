@@ -20,13 +20,28 @@
 
 ## 关于我 / About
 
-我是传康Kk，工科背景，个人开发者。平时做软件系统开发、嵌入式应用、工程仿真和科学计算，也涉及金融数据、量化研究与风险分析工具。关注实际业务中的技术问题，从需求梳理、方案设计到实现与验证。
+我是传康Kk，工科背景，个人开发者，主要做跨学科的软件研发、工程仿真和数据分析。平时接触的项目不局限于某一种软件或专业，从嵌入式系统、工业仿真、材料制造，到金融量化、商业研究和科研计算都有涉及。
 
-欢迎联系我开展技术交流、联合开发及项目合作。合作以合法合规、授权明确为前提；金融方向限于数据分析、研究和软件研发，不提供投资建议、代客交易或资金管理服务。
+我更关注问题本身：模型与参数有没有依据，程序能否正常运行，数据和结果是否经得起核对。欢迎有实际需求的个人、研究人员及企业联系我开展技术交流或联合研发。
 
-I'm Chuankang KK, an independent developer with an engineering background. My work spans software systems, embedded applications, engineering simulation, scientific computing, financial data and quantitative research. I enjoy working on practical technical problems, from requirements and design to implementation and validation.
+I'm Chuankang KK, an independent developer with an engineering background. My work spans software development, embedded systems, engineering simulation, manufacturing, financial analytics, business research and scientific computing. I focus on reproducible methods, reliable software and practical results.
 
-Open to technical collaboration and authorized development projects. Financial work is limited to research, analytics and software development; no investment advice, brokerage or fund management is offered.
+### 专业方向 / Areas of practice
+
+| 方向 / Focus | 技术内容 / Scope |
+|:---|:---|
+| 软件与 AI / Software &amp; AI | 全栈开发、桌面与移动应用、数据系统、智能体、机器学习、计算机视觉、自然语言处理 |
+| 嵌入式与自动化 / Embedded &amp; Automation | 单片机、PLC、物联网、传感器、工业通信、控制算法、机器人 |
+| 工程与制造 / Engineering &amp; Manufacturing | 机械与结构、电力系统、电力电子、流体与传热、材料成形、铸造、加工工艺、CAD/CAE |
+| 金融与量化 / Finance &amp; Quantitative Research | 经济计量、资产定价、时间序列、财务分析、估值、风险建模、策略研究与回测 |
+| 商科与社会科学 / Business &amp; Social Science | 市场与行业研究、管理分析、问卷设计、统计建模、结构方程模型、商业计划分析 |
+| 数据科学与科研 / Data &amp; Scientific Research | 数据清洗、统计推断、数学建模、优化算法、生物信息学及非临床研究数据分析 |
+| 地理、环境与能源 / GIS, Environment &amp; Energy | GIS 与遥感、水文环境、碳排放核算、能源系统优化、建筑能耗 |
+| 国际学习与技术文书 / International Learning &amp; Documentation | 中英文专业沟通、课程知识辅导、研究方法讲解、技术报告、图表与演示、语言编辑 |
+
+<sub>合作以真实数据、合法合规及明确授权为前提。金融方向限于研究、分析及软件技术研发，不提供投资建议、代客交易或资金管理；学术支持遵守院校诚信规范，不代替他人完成考核。涉及工程安全、医疗或其他受监管事项的实际应用，须由有资质的专业人员审核。</sub>
+
+<sub>Collaboration is limited to lawful and authorized work. Financial activities are research, analytics and software development only. Academic support respects institutional integrity rules. Regulated or safety-critical applications require appropriate professional review.</sub>
 
 ## 工程项目 / Engineering
 
@@ -67,7 +82,7 @@ Open to technical collaboration and authorized development projects. Financial w
 
 <img src="https://skillicons.dev/icons?i=html,css,react,vue,nextjs,nodejs,fastapi,django,flask,threejs,tailwind,vite,electron&amp;theme=dark" alt="HTML, CSS, React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
 
-REST API · WebSocket · MCP · CLI · Desktop &amp; Mobile Applications
+REST API · WebSocket · MCP · CLI · Spring Boot · PyQt · Desktop &amp; Mobile Applications
 
 **Data &amp; Infrastructure / 数据与云端部署**
 
@@ -79,23 +94,32 @@ SQLite · SQL · CI/CD · Windows · macOS · Linux
 
 <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,c,cpp,cmake&amp;theme=dark" alt="Arduino, Raspberry Pi, C, C++, CMake" />
 
-MCU · STM32 · ESP32 · Arduino · UART · SPI · I²C · CAN · Wi-Fi · LoRa · PCB Design
+MCU · STM32 · ESP32 · 8051 · Arduino · FreeRTOS · UART · SPI · I²C · CAN · Modbus · MQTT · Wi-Fi · LoRa · PCB Design
 
 **Scientific Computing &amp; AI / 科学计算与人工智能**
 
 <img src="https://skillicons.dev/icons?i=matlab,py,pytorch,tensorflow,sklearn,opencv,latex&amp;theme=dark" alt="MATLAB, Python, PyTorch, TensorFlow, scikit-learn, OpenCV, LaTeX" />
 
-MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyter · SPSS · Weka · LLM Agents
+MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyter · SPSS · Weka · Stata · R · LLM Agents · RAG
 
 </div>
 
-| 专业领域 / Domain | 工具与方向 / Tools &amp; Methods |
+| 专业领域 / Domain | 工具与技术方向 / Tools &amp; Methods |
 |:---|:---|
-| 机械与结构 / Mechanical &amp; Structural | ANSYS · SolidWorks · ProCAST · SCIA Engineer |
-| 电气与电子 / Electrical &amp; Electronics | PSASP · PSIM · PLECS · Altium Designer · EDA |
-| 系统建模 / Systems Modeling | Vensim · Ventsim DESIGN · Arena · Simio · System Dynamics |
-| 金融与量化 / Financial Analytics | Python · SQL · 金融数据处理 · 时间序列 · 量化研究 · 风险分析 |
-| 自动化与交付 / Automation | GUI Automation · API Integration · Native Tooling · Testing · Technical Documentation |
+| 机械、结构与多物理 / Mechanical &amp; CAE | ANSYS · SolidWorks · Abaqus · COMSOL · SCIA Engineer · CAD/CAE · FEA · CFD |
+| 材料与先进制造 / Materials &amp; Manufacturing | ProCAST · MAGMA · Flow-3D CAST · DEFORM · JMatPro · Simufact · Moldflow · Materials Studio · LAMMPS |
+| 电气与电子 / Electrical &amp; Electronics | PSASP · PSIM · PLECS · LTspice · PSCAD · PowerFactory · PSS/E · ETAP · Altium Designer · KiCad · Proteus |
+| 工业控制与机器人 / Industrial Control | TIA Portal · GX Works · WinCC · ROS · MATLAB/Simulink · PID · MPC · LQR · 系统辨识 |
+| 系统仿真与运筹 / Simulation &amp; OR | Vensim · Ventsim DESIGN · Arena · Simio · AnyLogic · FlexSim · Gurobi · CPLEX · Pyomo |
+| 金融与经济 / Finance &amp; Econometrics | Stata · R · Python · Excel · Panel Data · DID · GARCH · Volatility · Backtesting · Valuation |
+| 商业与问卷统计 / Business &amp; Statistical Analysis | SPSS · AMOS · Mplus · SmartPLS · R · EFA/CFA · SEM · PROCESS · Industry Research |
+| AI 与数据科学 / AI &amp; Data Science | PyTorch · TensorFlow · scikit-learn · XGBoost · OpenCV · YOLO · Transformers · RAG · Data Visualization |
+| GIS、环境与能源 / GIS &amp; Energy | ArcGIS Pro · QGIS · ENVI · Google Earth Engine · SWAT · EnergyPlus · HOMER · OpenLCA |
+| 生物信息与研究分析 / Bioinformatics &amp; Research Data | R/Bioconductor · DESeq2 · Seurat · Survival Analysis · Research Data Processing |
+| 文档与技术交流 / Documentation | LaTeX · Markdown · Microsoft Office · Origin · Technical Writing · Bilingual Editing · Research Visualization |
+| 自动化与交付 / Automation | API Integration · GUI Automation · CI/CD · Native Tooling · Testing · Reproducible Workflows |
+
+<sub>具体项目的工具版本、许可、技术边界与交付范围以双方确认的需求为准。</sub>
 
 ## GitHub 记录 / Activity
 
