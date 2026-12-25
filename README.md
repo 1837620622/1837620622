@@ -1,14 +1,14 @@
 <div align="center">
 
-<a href="https://github.com/1837620622/1837620622/blob/main/README.en.md"><img src="https://img.shields.io/badge/English-13A6D7?style=flat-square&amp;logo=googletranslate&amp;logoColor=white&amp;label=" alt="English version" /></a>
+<a href="https://github.com/1837620622/1837620622/blob/main/README.en.md"><img src="./assets/buttons/flat-language-zh.svg" alt="English version" /></a>
 
-<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@92680651dae101e5cc8470aa80fe6a941aaf007c/assets/profile-typing-zh.svg" width="100%" alt="你好，我是传康Kk · 万能程序员 · 软件、工程与金融量化" />
+<img src="./assets/profile-typing-zh.svg" width="100%" alt="你好，我是传康Kk · 万能程序员 · 软件、工程与金融量化" />
 
 ### 传康Kk · 万能程序员
 
 **软件开发 · 嵌入式系统 · 工程仿真 · 金融量化**
 
-<a href="https://www.chuankangkk.top/"><img src="https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E5%AE%98%E7%BD%91-0078FF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&amp;label=" alt="个人官网" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/%E9%82%AE%E4%BB%B6%E5%90%88%E4%BD%9C-A735F2?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;label=" alt="邮件合作" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="https://img.shields.io/badge/%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-F36B13?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=" alt="公开仓库" /></a>
+<a href="https://www.chuankangkk.top/"><img src="./assets/buttons/flat-web-zh.svg" alt="个人官网" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/flat-mail-zh.svg" alt="邮件合作" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="./assets/buttons/flat-code-zh.svg" alt="公开仓库" /></a>
 
 <br/>
 
@@ -22,7 +22,7 @@
 
 ## 关于我
 
-我是传康Kk，工科背景，个人开发者。平时做软件和嵌入式系统开发，也做工程仿真、材料制造、金融量化、商业分析和科研计算。
+我是传康Kk，工科背景，个人开发者。2015 年开始编程，早期主要做网站前后端开发，后来逐步涉足嵌入式系统、大语言模型应用与后训练、工程仿真和科研计算。目前也参与海外企业的金融量化与风险监测相关技术合作，主要方向包括数据分析、风险建模和软件开发。除此之外，我也从事材料制造、商业分析等跨学科技术工作。
 
 从需求、建模和代码实现到运行验证，我会根据项目选择合适的工具。个人、研究人员和企业有开发或者技术合作需求，都可以通过邮箱联系我。
 
@@ -78,29 +78,29 @@
 
 **编程语言**
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,go,rust,c,cs,bash,powershell&amp;theme=dark" alt="Python, TypeScript, JavaScript, Java, C++, Go, Rust, C, C#, Bash, PowerShell" />
+<img src="./assets/skills/languages.svg" alt="Python, TypeScript, JavaScript, Java, C++, Go, Rust, C, C#, Bash, PowerShell" />
 
 **全栈与应用开发**
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vue,nextjs,nodejs,fastapi,django,flask,threejs,tailwind,vite,electron&amp;theme=dark" alt="HTML, CSS, React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
+<img src="./assets/skills/fullstack.svg" alt="HTML, CSS, React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
 
 REST API · WebSocket · MCP · CLI · Spring Boot · PyQt · Desktop &amp; Mobile Applications
 
 **数据与云端部署**
 
-<img src="https://skillicons.dev/icons?i=docker,linux,git,postgres,mysql,redis,mongodb,workers,cloudflare,github,githubactions,nginx,kubernetes,vscode&amp;theme=dark" alt="Docker, Linux, Git, PostgreSQL, MySQL, Redis, MongoDB, Workers, Cloudflare, GitHub, GitHub Actions, Nginx, Kubernetes, VS Code" />
+<img src="./assets/skills/data-cloud.svg" alt="Docker, Linux, Git, PostgreSQL, MySQL, Redis, MongoDB, Workers, Cloudflare, GitHub, GitHub Actions, Nginx, Kubernetes, VS Code" />
 
 SQLite · SQL · CI/CD · Windows · macOS · Linux
 
 **嵌入式与硬件**
 
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,c,cpp,cmake&amp;theme=dark" alt="Arduino, Raspberry Pi, C, C++, CMake" />
+<img src="./assets/skills/embedded.svg" alt="Arduino, Raspberry Pi, C, C++, CMake" />
 
 MCU · STM32 · ESP32 · 8051 · Arduino · FreeRTOS · UART · SPI · I²C · CAN · Modbus · MQTT · Wi-Fi · LoRa · PCB Design
 
 **科学计算与人工智能**
 
-<img src="https://skillicons.dev/icons?i=matlab,py,pytorch,tensorflow,sklearn,opencv,latex&amp;theme=dark" alt="MATLAB, Python, PyTorch, TensorFlow, scikit-learn, OpenCV, LaTeX" />
+<img src="./assets/skills/science-ai.svg" alt="MATLAB, Python, PyTorch, TensorFlow, scikit-learn, OpenCV, LaTeX" />
 
 MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyter · SPSS · Weka · Stata · R · LLM Agents · RAG
 
@@ -148,7 +148,7 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 **技术交流 · 项目合作**
 
-<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/%E9%82%AE%E4%BB%B6%E5%90%88%E4%BD%9C-A735F2?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;label=" alt="邮件合作" /></a><br/>
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/flat-mail-zh.svg" alt="邮件合作" /></a><br/>
 [2040168455@qq.com](mailto:2040168455@qq.com)
 
 项目需求、技术问题或联合开发，欢迎通过邮件联系。<br/>

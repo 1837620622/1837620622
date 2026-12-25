@@ -1,14 +1,14 @@
 <div align="center">
 
-<a href="https://github.com/1837620622"><img src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-13A6D7?style=flat-square&amp;logo=googletranslate&amp;logoColor=white&amp;label=" alt="简体中文" /></a>
+<a href="https://github.com/1837620622"><img src="./assets/buttons/flat-language-en.svg" alt="简体中文" /></a>
 
-<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@92680651dae101e5cc8470aa80fe6a941aaf007c/assets/profile-typing-en.svg" width="100%" alt="Hi, I’m Chuankang KK! · Independent Developer · Engineering &amp; Software" />
+<img src="./assets/profile-typing-en.svg" width="100%" alt="Hi, I’m Chuankang KK! · Independent Developer · Engineering &amp; Software" />
 
 ### Chuankang KK · Independent Developer
 
 **Software · Embedded Systems · Engineering Simulation · Quantitative Research**
 
-<a href="https://www.chuankangkk.top/"><img src="https://img.shields.io/badge/Official%20Website-0078FF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&amp;label=" alt="Official website" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email%20Me-A735F2?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;label=" alt="Email me" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="https://img.shields.io/badge/Repositories-F36B13?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=" alt="Repositories" /></a>
+<a href="https://www.chuankangkk.top/"><img src="./assets/buttons/flat-web-en.svg" alt="Official website" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/flat-mail-en.svg" alt="Email me" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="./assets/buttons/flat-code-en.svg" alt="Repositories" /></a>
 
 <br/>
 
@@ -22,7 +22,7 @@
 
 ## About
 
-I'm Chuankang KK, an independent developer with an engineering background. My work covers software and embedded systems development, engineering simulation, materials and manufacturing, quantitative finance, business analytics and scientific computing.
+I'm Chuankang KK, an independent developer with an engineering background. I started programming in 2015, initially focusing on front-end and back-end web development. My work has since expanded into embedded systems, large language model applications and post-training, engineering simulation, and scientific computing. I also collaborate with overseas companies on technical projects involving quantitative finance and risk monitoring, focusing on data analysis, risk modelling, and software development. My work also covers materials and manufacturing, business analytics, and other interdisciplinary applications.
 
 From requirements and modeling to implementation and testing, I choose tools to suit the project. I'm available by email for development and technical collaboration with individuals, researchers and businesses.
 
@@ -77,29 +77,29 @@ I also work across disciplines. Examples include embedded data acquisition and m
 
 **Languages &amp; Scripting**
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,go,rust,c,cs,bash,powershell&amp;theme=dark" alt="Python, TypeScript, JavaScript, Java, C++, Go, Rust, C, C#, Bash, PowerShell" />
+<img src="./assets/skills/languages.svg" alt="Python, TypeScript, JavaScript, Java, C++, Go, Rust, C, C#, Bash, PowerShell" />
 
 **Web &amp; Application**
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vue,nextjs,nodejs,fastapi,django,flask,threejs,tailwind,vite,electron&amp;theme=dark" alt="HTML, CSS, React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
+<img src="./assets/skills/fullstack.svg" alt="HTML, CSS, React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
 
 REST API · WebSocket · MCP · CLI · Spring Boot · PyQt · Desktop &amp; Mobile Applications
 
 **Data &amp; Infrastructure**
 
-<img src="https://skillicons.dev/icons?i=docker,linux,git,postgres,mysql,redis,mongodb,workers,cloudflare,github,githubactions,nginx,kubernetes,vscode&amp;theme=dark" alt="Docker, Linux, Git, PostgreSQL, MySQL, Redis, MongoDB, Workers, Cloudflare, GitHub, GitHub Actions, Nginx, Kubernetes, VS Code" />
+<img src="./assets/skills/data-cloud.svg" alt="Docker, Linux, Git, PostgreSQL, MySQL, Redis, MongoDB, Workers, Cloudflare, GitHub, GitHub Actions, Nginx, Kubernetes, VS Code" />
 
 SQLite · SQL · CI/CD · Windows · macOS · Linux
 
 **Embedded Systems**
 
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,c,cpp,cmake&amp;theme=dark" alt="Arduino, Raspberry Pi, C, C++, CMake" />
+<img src="./assets/skills/embedded.svg" alt="Arduino, Raspberry Pi, C, C++, CMake" />
 
 MCU · STM32 · ESP32 · 8051 · Arduino · FreeRTOS · UART · SPI · I²C · CAN · Modbus · MQTT · Wi-Fi · LoRa · PCB Design
 
 **Scientific Computing &amp; AI**
 
-<img src="https://skillicons.dev/icons?i=matlab,py,pytorch,tensorflow,sklearn,opencv,latex&amp;theme=dark" alt="MATLAB, Python, PyTorch, TensorFlow, scikit-learn, OpenCV, LaTeX" />
+<img src="./assets/skills/science-ai.svg" alt="MATLAB, Python, PyTorch, TensorFlow, scikit-learn, OpenCV, LaTeX" />
 
 MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyter · SPSS · Weka · Stata · R · LLM Agents · RAG
 
@@ -147,7 +147,7 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 **Technical Collaboration**
 
-<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email%20Me-A735F2?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;label=" alt="Email me" /></a><br/>
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/flat-mail-en.svg" alt="Email me" /></a><br/>
 [2040168455@qq.com](mailto:2040168455@qq.com)
 
 
