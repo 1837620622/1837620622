@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/1837620622/1837620622/blob/main/README.en.md"><img src="./assets/buttons/language-zh.svg" width="118" height="40" alt="English version" /></a>
+<a href="https://github.com/1837620622/1837620622/blob/main/README.en.md"><img src="https://img.shields.io/badge/English-13A6D7?style=flat-square&amp;logo=googletranslate&amp;logoColor=white&amp;label=" alt="English version" /></a>
 
 <img src="./assets/profile-typing-zh.svg" width="100%" alt="你好，我是传康Kk · 万能程序员 · 软件、工程与金融量化" />
 
@@ -8,7 +8,7 @@
 
 **软件开发 · 嵌入式系统 · 工程仿真 · 金融量化**
 
-<a href="https://www.chuankangkk.top/"><img src="./assets/buttons/web-zh.svg" width="160" height="40" alt="个人官网" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/mail-zh.svg" width="160" height="40" alt="邮件合作" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="./assets/buttons/code-zh.svg" width="160" height="40" alt="公开仓库" /></a>
+<a href="https://www.chuankangkk.top/"><img src="https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E5%AE%98%E7%BD%91-0078FF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&amp;label=" alt="个人官网" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/%E9%82%AE%E4%BB%B6%E5%90%88%E4%BD%9C-A735F2?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;label=" alt="邮件合作" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="https://img.shields.io/badge/%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-F36B13?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=" alt="公开仓库" /></a>
 
 <br/>
 
@@ -148,7 +148,7 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 **技术交流 · 项目合作**
 
-<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/mail-zh.svg" width="160" height="40" alt="邮件合作" /></a><br/>
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/%E9%82%AE%E4%BB%B6%E5%90%88%E4%BD%9C-A735F2?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;label=" alt="邮件合作" /></a><br/>
 [2040168455@qq.com](mailto:2040168455@qq.com)
 
 项目需求、技术问题或联合开发，欢迎通过邮件联系。<br/>
