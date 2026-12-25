@@ -1,14 +1,14 @@
 <div align="center">
 
-<a href="https://github.com/1837620622"><img src="./assets/buttons/flat-language-en.svg" alt="简体中文" /></a>
+<a href="https://github.com/1837620622"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-language-en.svg" alt="简体中文" /></a>
 
-<img src="./assets/profile-typing-en.svg" width="100%" alt="Hi, I’m Chuankang KK! · Independent Developer · Engineering &amp; Software" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/profile-typing-en.svg" width="100%" alt="Hi, I’m Chuankang KK! · Independent Developer · Engineering &amp; Software" />
 
 ### Chuankang KK · Independent Developer
 
 **Software · Embedded Systems · Engineering Simulation · Quantitative Research**
 
-<a href="https://www.chuankangkk.top/"><img src="./assets/buttons/flat-web-en.svg" alt="Official website" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/flat-mail-en.svg" alt="Email me" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="./assets/buttons/flat-code-en.svg" alt="Repositories" /></a>
+<a href="https://www.chuankangkk.top/"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-web-en.svg" alt="Official website" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-mail-en.svg" alt="Email me" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-code-en.svg" alt="Repositories" /></a>
 
 <br/>
 
@@ -77,29 +77,29 @@ I also work across disciplines. Examples include embedded data acquisition and m
 
 **Languages &amp; Scripting**
 
-<img src="./assets/skills/languages.svg" alt="Python, TypeScript, JavaScript, Java, C++, Go, Rust, C, C#, Bash, PowerShell" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/skills/languages.svg" alt="Python, TypeScript, JavaScript, Java, C++, Go, Rust, C, C#, Bash, PowerShell" />
 
 **Web &amp; Application**
 
-<img src="./assets/skills/fullstack.svg" alt="HTML, CSS, React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/skills/fullstack.svg" alt="HTML, CSS, React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
 
 REST API · WebSocket · MCP · CLI · Spring Boot · PyQt · Desktop &amp; Mobile Applications
 
 **Data &amp; Infrastructure**
 
-<img src="./assets/skills/data-cloud.svg" alt="Docker, Linux, Git, PostgreSQL, MySQL, Redis, MongoDB, Workers, Cloudflare, GitHub, GitHub Actions, Nginx, Kubernetes, VS Code" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/skills/data-cloud.svg" alt="Docker, Linux, Git, PostgreSQL, MySQL, Redis, MongoDB, Workers, Cloudflare, GitHub, GitHub Actions, Nginx, Kubernetes, VS Code" />
 
 SQLite · SQL · CI/CD · Windows · macOS · Linux
 
 **Embedded Systems**
 
-<img src="./assets/skills/embedded.svg" alt="Arduino, Raspberry Pi, C, C++, CMake" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/skills/embedded.svg" alt="Arduino, Raspberry Pi, C, C++, CMake" />
 
 MCU · STM32 · ESP32 · 8051 · Arduino · FreeRTOS · UART · SPI · I²C · CAN · Modbus · MQTT · Wi-Fi · LoRa · PCB Design
 
 **Scientific Computing &amp; AI**
 
-<img src="./assets/skills/science-ai.svg" alt="MATLAB, Python, PyTorch, TensorFlow, scikit-learn, OpenCV, LaTeX" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/skills/science-ai.svg" alt="MATLAB, Python, PyTorch, TensorFlow, scikit-learn, OpenCV, LaTeX" />
 
 MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyter · SPSS · Weka · Stata · R · LLM Agents · RAG
 
@@ -147,7 +147,7 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 **Technical Collaboration**
 
-<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/flat-mail-en.svg" alt="Email me" /></a><br/>
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-mail-en.svg" alt="Email me" /></a><br/>
 [2040168455@qq.com](mailto:2040168455@qq.com)
 
 

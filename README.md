@@ -1,14 +1,14 @@
 <div align="center">
 
-<a href="https://github.com/1837620622/1837620622/blob/main/README.en.md"><img src="./assets/buttons/flat-language-zh.svg" alt="English version" /></a>
+<a href="https://github.com/1837620622/1837620622/blob/main/README.en.md"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-language-zh.svg" alt="English version" /></a>
 
-<img src="./assets/profile-typing-zh.svg" width="100%" alt="你好，我是传康Kk · 万能程序员 · 软件、工程与金融量化" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/profile-typing-zh.svg" width="100%" alt="你好，我是传康Kk · 万能程序员 · 软件、工程与金融量化" />
 
 ### 传康Kk · 万能程序员
 
 **软件开发 · 嵌入式系统 · 工程仿真 · 金融量化**
 
-<a href="https://www.chuankangkk.top/"><img src="./assets/buttons/flat-web-zh.svg" alt="个人官网" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/flat-mail-zh.svg" alt="邮件合作" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="./assets/buttons/flat-code-zh.svg" alt="公开仓库" /></a>
+<a href="https://www.chuankangkk.top/"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-web-zh.svg" alt="个人官网" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-mail-zh.svg" alt="邮件合作" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-code-zh.svg" alt="公开仓库" /></a>
 
 <br/>
 
@@ -78,29 +78,29 @@
 
 **编程语言**
 
-<img src="./assets/skills/languages.svg" alt="Python, TypeScript, JavaScript, Java, C++, Go, Rust, C, C#, Bash, PowerShell" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/skills/languages.svg" alt="Python, TypeScript, JavaScript, Java, C++, Go, Rust, C, C#, Bash, PowerShell" />
 
 **全栈与应用开发**
 
-<img src="./assets/skills/fullstack.svg" alt="HTML, CSS, React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/skills/fullstack.svg" alt="HTML, CSS, React, Vue, Next.js, Node.js, FastAPI, Django, Flask, Three.js, Tailwind, Vite, Electron" />
 
 REST API · WebSocket · MCP · CLI · Spring Boot · PyQt · Desktop &amp; Mobile Applications
 
 **数据与云端部署**
 
-<img src="./assets/skills/data-cloud.svg" alt="Docker, Linux, Git, PostgreSQL, MySQL, Redis, MongoDB, Workers, Cloudflare, GitHub, GitHub Actions, Nginx, Kubernetes, VS Code" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/skills/data-cloud.svg" alt="Docker, Linux, Git, PostgreSQL, MySQL, Redis, MongoDB, Workers, Cloudflare, GitHub, GitHub Actions, Nginx, Kubernetes, VS Code" />
 
 SQLite · SQL · CI/CD · Windows · macOS · Linux
 
 **嵌入式与硬件**
 
-<img src="./assets/skills/embedded.svg" alt="Arduino, Raspberry Pi, C, C++, CMake" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/skills/embedded.svg" alt="Arduino, Raspberry Pi, C, C++, CMake" />
 
 MCU · STM32 · ESP32 · 8051 · Arduino · FreeRTOS · UART · SPI · I²C · CAN · Modbus · MQTT · Wi-Fi · LoRa · PCB Design
 
 **科学计算与人工智能**
 
-<img src="./assets/skills/science-ai.svg" alt="MATLAB, Python, PyTorch, TensorFlow, scikit-learn, OpenCV, LaTeX" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/skills/science-ai.svg" alt="MATLAB, Python, PyTorch, TensorFlow, scikit-learn, OpenCV, LaTeX" />
 
 MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyter · SPSS · Weka · Stata · R · LLM Agents · RAG
 
@@ -148,7 +148,7 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 **技术交流 · 项目合作**
 
-<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/flat-mail-zh.svg" alt="邮件合作" /></a><br/>
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-mail-zh.svg" alt="邮件合作" /></a><br/>
 [2040168455@qq.com](mailto:2040168455@qq.com)
 
 项目需求、技术问题或联合开发，欢迎通过邮件联系。<br/>
