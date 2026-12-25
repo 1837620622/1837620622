@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/1837620622/1837620622/blob/main/README.en.md"><img src="https://img.shields.io/badge/Language-English-6366F1?style=flat-square&amp;logo=googletranslate&amp;logoColor=white" alt="English version" /></a>
+<a href="https://github.com/1837620622/1837620622/blob/main/README.en.md"><img src="./assets/buttons/language-zh.svg" width="118" height="40" alt="English version" /></a>
 
 <img src="./assets/profile-typing-zh.svg" width="100%" alt="你好，我是传康Kk · 万能程序员 · 软件、工程与金融量化" />
 
@@ -8,14 +8,13 @@
 
 **软件开发 · 嵌入式系统 · 工程仿真 · 金融量化**
 
-<a href="https://www.chuankangkk.top/"><img src="https://img.shields.io/badge/CKSTUDIO-%E4%B8%AA%E4%BA%BA%E5%AE%98%E7%BD%91-315D7C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="访问个人官网 CKSTUDIO" /></a>
+<a href="https://www.chuankangkk.top/"><img src="./assets/buttons/web-zh.svg" width="160" height="40" alt="个人官网" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/mail-zh.svg" width="160" height="40" alt="邮件合作" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="./assets/buttons/code-zh.svg" width="160" height="40" alt="公开仓库" /></a>
 
-<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/%E9%82%AE%E4%BB%B6-%E9%A1%B9%E7%9B%AE%E5%90%88%E4%BD%9C-8B5CF6?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email for project collaboration" /></a>
-<a href="https://github.com/1837620622?tab=repositories"><img src="https://img.shields.io/badge/GitHub-%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-0891B2?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Browse public repositories" /></a>
-<a href="https://github.com/1837620622?tab=followers"><img src="https://img.shields.io/github/followers/1837620622?style=flat-square&amp;logo=github&amp;label=%E5%85%B3%E6%B3%A8&amp;color=6366F1" alt="GitHub followers" /></a>
-<a href="https://github.com/1837620622?tab=stars"><img src="https://img.shields.io/github/stars/1837620622?style=flat-square&amp;logo=github&amp;label=%E6%98%9F%E6%A0%87&amp;color=CA8A04" alt="Repository stars" /></a>
-<img src="https://komarev.com/ghpvc/?username=1837620622&label=%E8%AE%BF%E9%97%AE%E9%87%8F&color=8B5CF6&style=flat-square" alt="Profile views" />
+<br/>
 
+<a href="https://github.com/1837620622?tab=followers"><img src="https://img.shields.io/github/followers/1837620622?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=7C3AED" alt="GitHub followers" /></a> &nbsp;
+<img src="https://img.shields.io/github/stars/1837620622?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=F59E0B" alt="Repository stars" /> &nbsp;
+<img src="https://komarev.com/ghpvc/?username=1837620622&amp;label=Views&amp;color=0EA5E9&amp;style=flat-square" alt="Profile views" />
 
 </div>
 
@@ -25,7 +24,9 @@
 
 我是传康Kk，工科背景，个人开发者。平时做软件和嵌入式系统开发，也做工程仿真、材料制造、金融量化、商业分析和科研计算。
 
-从需求、建模和代码实现到运行验证，我会根据项目选择合适的工具。个人、研究人员和企业的技术合作都可以通过邮箱联系我。
+从需求、建模和代码实现到运行验证，我会根据项目选择合适的工具。个人、研究人员和企业有开发或者技术合作需求，都可以通过邮箱联系我。
+
+不同专业的技术也可以一起用。例如，嵌入式设备与软件界面结合做数据采集和监测，工程仿真与自动化结合做参数分析，金融数据与软件系统结合做量化分析和风险监测。想进一步了解我的工作，可以先访问[个人官网 CKSTUDIO](https://www.chuankangkk.top/)，也可以发邮件沟通项目。
 
 
 ### 专业方向
@@ -147,7 +148,8 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 **技术交流 · 项目合作**
 
-<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email-2040168455%40qq.com-8B5CF6?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email: 2040168455@qq.com" /></a>
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/mail-zh.svg" width="160" height="40" alt="邮件合作" /></a><br/>
+[2040168455@qq.com](mailto:2040168455@qq.com)
 
 项目需求、技术问题或联合开发，欢迎通过邮件联系。<br/>
 
