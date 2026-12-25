@@ -8,7 +8,7 @@
 
 **Software · Embedded Systems · Engineering Simulation · Quantitative Research**
 
-<a href="https://www.chuankangkk.top/"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-web-en.svg" alt="Official website" /></a> &nbsp; <a href="mailto:cknb888@gmail.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-mail-en.svg" alt="Email me" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-code-en.svg" alt="Repositories" /></a>
+<a href="https://www.chuankangkk.top/"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-web-en.svg" alt="Official website" /></a> &nbsp; <a href="mailto:chuankangkk1@gmail.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-mail-en.svg" alt="Email me" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-code-en.svg" alt="Repositories" /></a>
 
 <br/>
 
@@ -147,8 +147,8 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 **Technical Collaboration**
 
-<a href="mailto:cknb888@gmail.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-mail-en.svg" alt="Email me" /></a><br/>
-[cknb888@gmail.com](mailto:cknb888@gmail.com)
+<a href="mailto:chuankangkk1@gmail.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-mail-en.svg" alt="Email me" /></a><br/>
+[chuankangkk1@gmail.com](mailto:chuankangkk1@gmail.com)
 
 
 <sub>For project inquiries, technical questions or collaboration, please reach out by email.</sub>
