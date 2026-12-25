@@ -103,38 +103,38 @@ motto: 技术可以让生活更美好
 
 <div align="center">
 
-<a href="https://github.com/1837620622/cloudflare-bypass-2026">
-  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=cloudflare-bypass-2026&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="cloudflare-bypass-2026"/>
+<a href="https://github.com/1837620622/psasp-powerflow-skill">
+  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=psasp-powerflow-skill&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="psasp-powerflow-skill"/>
 </a>
-<a href="https://github.com/1837620622/chatgpt-specimen-toolbox">
-  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=chatgpt-specimen-toolbox&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="chatgpt-specimen-toolbox"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/1837620622/windsurf-account-manager-releases">
-  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=windsurf-account-manager-releases&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="windsurf-account-manager-releases"/>
-</a>
-<a href="https://github.com/1837620622/cto-new-openai-proxy">
-  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=cto-new-openai-proxy&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="cto-new-openai-proxy"/>
+<a href="https://github.com/1837620622/ad-and-psim-skill">
+  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=ad-and-psim-skill&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="ad-and-psim-skill"/>
 </a>
 
 <br/>
 
-<a href="https://github.com/1837620622/winsurf-switch">
-  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=winsurf-switch&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="winsurf-switch"/>
+<a href="https://github.com/1837620622/scia-engineer-skills">
+  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=scia-engineer-skills&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="scia-engineer-skills"/>
 </a>
-<a href="https://github.com/1837620622/wifi-security-toolkit">
-  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=wifi-security-toolkit&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="wifi-security-toolkit"/>
+<a href="https://github.com/1837620622/vensim-system-dynamics-skill">
+  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=vensim-system-dynamics-skill&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="vensim-system-dynamics-skill"/>
 </a>
 
 <br/>
 
-<a href="https://github.com/1837620622/fund-cn">
-  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=fund-cn&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="fund-cn"/>
+<a href="https://github.com/1837620622/arena-agent-cn">
+  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=arena-agent-cn&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="arena-agent-cn"/>
 </a>
-<a href="https://github.com/1837620622/free-vpn-cknb">
-  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=free-vpn-cknb&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="free-vpn-cknb"/>
+<a href="https://github.com/1837620622/mathematica-skill">
+  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=mathematica-skill&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="mathematica-skill"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/1837620622/MacFullBar">
+  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=MacFullBar&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="MacFullBar"/>
+</a>
+<a href="https://github.com/1837620622/MicrosoftStoreRepairTool">
+  <img src="https://github-readme-stats.zohan.tech/api/pin/?username=1837620622&repo=MicrosoftStoreRepairTool&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F0FF&icon_color=A371F7&text_color=c9d1d9" height="118" alt="MicrosoftStoreRepairTool"/>
 </a>
 
 </div>
@@ -143,19 +143,18 @@ motto: 技术可以让生活更美好
 
 | Project | Stars | 说明 |
 |---------|:-----:|------|
-| [cloudflare-bypass-2026](https://github.com/1837620622/cloudflare-bypass-2026) | <img src="https://img.shields.io/github/stars/1837620622/cloudflare-bypass-2026?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="cloudflare-bypass-2026 stars"/> | 绕过 Cloudflare Turnstile 人机验证的工具集 |
-| [chatgpt-specimen-toolbox](https://github.com/1837620622/chatgpt-specimen-toolbox) | <img src="https://img.shields.io/github/stars/1837620622/chatgpt-specimen-toolbox?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="chatgpt-specimen-toolbox stars"/> | ChatGPT 登录态在 9 种格式间互转，油猴脚本加浏览器扩展 |
-| [windsurf-account-manager-releases](https://github.com/1837620622/windsurf-account-manager-releases) | <img src="https://img.shields.io/github/stars/1837620622/windsurf-account-manager-releases?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="windsurf-account-manager-releases stars"/> | Windsurf 多账号桌面端，自动续 token、看额度 |
-| [cto-new-openai-proxy](https://github.com/1837620622/cto-new-openai-proxy) | <img src="https://img.shields.io/github/stars/1837620622/cto-new-openai-proxy?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="cto-new-openai-proxy stars"/> | 兼容 OpenAI / Anthropic 的反代，账号池轮询带面板 |
-| [winsurf-switch](https://github.com/1837620622/winsurf-switch) | <img src="https://img.shields.io/github/stars/1837620622/winsurf-switch?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="winsurf-switch stars"/> | Windsurf 多账号一键切换 |
-| [wifi-security-toolkit](https://github.com/1837620622/wifi-security-toolkit) | <img src="https://img.shields.io/github/stars/1837620622/wifi-security-toolkit?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="wifi-security-toolkit stars"/> | WPA 抓包加 hashcat 跑字典，附 2GB 中文优化字典 |
-| [fund-cn](https://github.com/1837620622/fund-cn) | <img src="https://img.shields.io/github/stars/1837620622/fund-cn?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="fund-cn stars"/> | 国内基金实时估值，跑在 Cloudflare Workers |
-| [free-vps](https://github.com/1837620622/free-vps) | <img src="https://img.shields.io/github/stars/1837620622/free-vps?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="free-vps stars"/> | 免费 VPS 和容器平台整理 |
-| [Gold-Price-Quantitative-Monitoring-System](https://github.com/1837620622/Gold-Price-Quantitative-Monitoring-System) | <img src="https://img.shields.io/github/stars/1837620622/Gold-Price-Quantitative-Monitoring-System?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="Gold-Price-Quantitative-Monitoring-System stars"/> | 黄金量化监控面板，接 AI 做分析 |
-| [codex-red-team-prompt](https://github.com/1837620622/codex-red-team-prompt) | <img src="https://img.shields.io/github/stars/1837620622/codex-red-team-prompt?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="codex-red-team-prompt stars"/> | 给 Codex 注入自定义系统提示词，红队研究用 |
-| [windsurf-unlimited-cknb](https://github.com/1837620622/windsurf-unlimited-cknb) | <img src="https://img.shields.io/github/stars/1837620622/windsurf-unlimited-cknb?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="windsurf-unlimited-cknb stars"/> | Windsurf 破解版工具包 |
-| [codex-inviter](https://github.com/1837620622/codex-inviter) | <img src="https://img.shields.io/github/stars/1837620622/codex-inviter?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="codex-inviter stars"/> | 一键发 ChatGPT Codex 邀请的网页 |
-| [free-vpn-cknb](https://github.com/1837620622/free-vpn-cknb) | <img src="https://img.shields.io/github/stars/1837620622/free-vpn-cknb?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="free-vpn-cknb stars"/> | 免费 VPN 情报站，17 个源聚合，3D 页面 |
+| [psasp-powerflow-skill](https://github.com/1837620622/psasp-powerflow-skill) | <img src="https://img.shields.io/github/stars/1837620622/psasp-powerflow-skill?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="psasp-powerflow-skill stars"/> | 原生潮流计算与工程核验，CLI / MCP / Python |
+| [ad-and-psim-skill](https://github.com/1837620622/ad-and-psim-skill) | <img src="https://img.shields.io/github/stars/1837620622/ad-and-psim-skill?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="ad-and-psim-skill stars"/> | Altium Designer 原理图与 PSIM 仿真自动化 |
+| [scia-engineer-skills](https://github.com/1837620622/scia-engineer-skills) | <img src="https://img.shields.io/github/stars/1837620622/scia-engineer-skills?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="scia-engineer-skills stars"/> | 结构建模、SAF 数据交换与工程预检 |
+| [vensim-system-dynamics-skill](https://github.com/1837620622/vensim-system-dynamics-skill) | <img src="https://img.shields.io/github/stars/1837620622/vensim-system-dynamics-skill?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="vensim-system-dynamics-skill stars"/> | 系统动力学建模、仿真与敏感性分析 |
+| [arena-agent-cn](https://github.com/1837620622/arena-agent-cn) | <img src="https://img.shields.io/github/stars/1837620622/arena-agent-cn?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="arena-agent-cn stars"/> | 离散事件仿真、原生报表与方案对比 |
+| [mathematica-skill](https://github.com/1837620622/mathematica-skill) | <img src="https://img.shields.io/github/stars/1837620622/mathematica-skill?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="mathematica-skill stars"/> | Wolfram Language 自动化计算与复算 |
+| [MacFullBar](https://github.com/1837620622/MacFullBar) | <img src="https://img.shields.io/github/stars/1837620622/MacFullBar?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="MacFullBar stars"/> | macOS 电池充电管理 |
+| [MicrosoftStoreRepairTool](https://github.com/1837620622/MicrosoftStoreRepairTool) | <img src="https://img.shields.io/github/stars/1837620622/MicrosoftStoreRepairTool?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="MicrosoftStoreRepairTool stars"/> | Windows 应用商店故障排查与修复 |
+| [fund-cn](https://github.com/1837620622/fund-cn) | <img src="https://img.shields.io/github/stars/1837620622/fund-cn?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="fund-cn stars"/> | 国内基金实时估值 |
+| [CK-find](https://github.com/1837620622/CK-find) | <img src="https://img.shields.io/github/stars/1837620622/CK-find?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="CK-find stars"/> | 全球基金实时估值 |
+| [Gold-Price-Quantitative-Monitoring-System](https://github.com/1837620622/Gold-Price-Quantitative-Monitoring-System) | <img src="https://img.shields.io/github/stars/1837620622/Gold-Price-Quantitative-Monitoring-System?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="Gold-Price-Quantitative-Monitoring-System stars"/> | 黄金价格监控与量化分析 |
+| [free-vps](https://github.com/1837620622/free-vps) | <img src="https://img.shields.io/github/stars/1837620622/free-vps?style=flat-square&logo=github&logoColor=white&label=&color=00F0FF&labelColor=161B22" alt="free-vps stars"/> | 免费 VPS 与容器服务资料 |
 
 ---
 
@@ -166,10 +165,8 @@ motto: 技术可以让生活更美好
 <a href="https://www.chuankangkk.top"><img src="https://img.shields.io/badge/Portal-www.chuankangkk.top-00F0FF?style=flat-square&labelColor=0D1117" alt="Portal"/></a>
 <a href="https://tv.chuankangkk.top"><img src="https://img.shields.io/badge/CKTV-tv.chuankangkk.top-A371F7?style=flat-square&labelColor=0D1117" alt="CKTV"/></a>
 <a href="https://ckmusic.chuankangkk.top"><img src="https://img.shields.io/badge/Music-ckmusic.chuankangkk.top-3FB950?style=flat-square&labelColor=0D1117" alt="Music"/></a>
-<a href="https://ck-img.chuankangkk.top"><img src="https://img.shields.io/badge/Image_Host-ck--img.chuankangkk.top-FB7299?style=flat-square&labelColor=0D1117" alt="Image Host"/></a>
 <a href="https://game.chuankangkk.top"><img src="https://img.shields.io/badge/Cloud_Games-game.chuankangkk.top-D29922?style=flat-square&labelColor=0D1117" alt="Cloud Games"/></a>
 <a href="https://gold.chuankangkk.top"><img src="https://img.shields.io/badge/Gold_Monitor-gold.chuankangkk.top-00F0FF?style=flat-square&labelColor=0D1117" alt="Gold Monitor"/></a>
-<a href="https://free-vpn.chuankangkk.top"><img src="https://img.shields.io/badge/VPN_情报站-free--vpn.chuankangkk.top-A371F7?style=flat-square&labelColor=0D1117" alt="VPN 情报站"/></a>
 
 </div>
 
