@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/1837620622"><img src="./assets/buttons/language-en.svg" width="118" height="40" alt="简体中文" /></a>
+<a href="https://github.com/1837620622"><img src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-13A6D7?style=flat-square&amp;logo=googletranslate&amp;logoColor=white&amp;label=" alt="简体中文" /></a>
 
 <img src="./assets/profile-typing-en.svg" width="100%" alt="Hi, I’m Chuankang KK! · Independent Developer · Engineering &amp; Software" />
 
@@ -8,7 +8,7 @@
 
 **Software · Embedded Systems · Engineering Simulation · Quantitative Research**
 
-<a href="https://www.chuankangkk.top/"><img src="./assets/buttons/web-en.svg" width="160" height="40" alt="Official website" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/mail-en.svg" width="160" height="40" alt="Email me" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="./assets/buttons/code-en.svg" width="160" height="40" alt="Repositories" /></a>
+<a href="https://www.chuankangkk.top/"><img src="https://img.shields.io/badge/Official%20Website-0078FF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&amp;label=" alt="Official website" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email%20Me-A735F2?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;label=" alt="Email me" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="https://img.shields.io/badge/Repositories-F36B13?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=" alt="Repositories" /></a>
 
 <br/>
 
@@ -147,7 +147,7 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 **Technical Collaboration**
 
-<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/mail-en.svg" width="160" height="40" alt="Email me" /></a><br/>
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email%20Me-A735F2?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;label=" alt="Email me" /></a><br/>
 [2040168455@qq.com](mailto:2040168455@qq.com)
 
 
