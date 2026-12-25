@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/1837620622"><img src="https://img.shields.io/badge/Language-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-6366F1?style=flat-square&amp;logo=googletranslate&amp;logoColor=white" alt="简体中文" /></a>
+<a href="https://github.com/1837620622"><img src="./assets/buttons/language-en.svg" width="118" height="40" alt="简体中文" /></a>
 
 <img src="./assets/profile-typing-en.svg" width="100%" alt="Hi, I’m Chuankang KK! · Independent Developer · Engineering &amp; Software" />
 
@@ -8,14 +8,13 @@
 
 **Software · Embedded Systems · Engineering Simulation · Quantitative Research**
 
-<a href="https://www.chuankangkk.top/"><img src="https://img.shields.io/badge/CKSTUDIO-Official%20Website-315D7C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Visit CKSTUDIO official website" /></a>
+<a href="https://www.chuankangkk.top/"><img src="./assets/buttons/web-en.svg" width="160" height="40" alt="Official website" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/mail-en.svg" width="160" height="40" alt="Email me" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="./assets/buttons/code-en.svg" width="160" height="40" alt="Repositories" /></a>
 
-<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email-Project%20Collaboration-8B5CF6?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email for project collaboration" /></a>
-<a href="https://github.com/1837620622?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0891B2?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Browse public repositories" /></a>
-<a href="https://github.com/1837620622?tab=followers"><img src="https://img.shields.io/github/followers/1837620622?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=6366F1" alt="GitHub followers" /></a>
-<a href="https://github.com/1837620622?tab=stars"><img src="https://img.shields.io/github/stars/1837620622?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=CA8A04" alt="Repository stars" /></a>
-<img src="https://komarev.com/ghpvc/?username=1837620622&label=Profile%20views&color=8B5CF6&style=flat-square" alt="Profile views" />
+<br/>
 
+<a href="https://github.com/1837620622?tab=followers"><img src="https://img.shields.io/github/followers/1837620622?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=7C3AED" alt="GitHub followers" /></a> &nbsp;
+<img src="https://img.shields.io/github/stars/1837620622?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=F59E0B" alt="Repository stars" /> &nbsp;
+<img src="https://komarev.com/ghpvc/?username=1837620622&amp;label=Views&amp;color=0EA5E9&amp;style=flat-square" alt="Profile views" />
 
 </div>
 
@@ -25,7 +24,9 @@
 
 I'm Chuankang KK, an independent developer with an engineering background. My work covers software and embedded systems development, engineering simulation, materials and manufacturing, quantitative finance, business analytics and scientific computing.
 
-From requirements and modeling to implementation and testing, I choose tools to suit the project. Individuals, researchers and businesses are welcome to contact me by email about technical collaboration.
+From requirements and modeling to implementation and testing, I choose tools to suit the project. I'm available by email for development and technical collaboration with individuals, researchers and businesses.
+
+I also work across disciplines. Examples include embedded data acquisition and monitoring interfaces, automated engineering simulations and parameter studies, and financial data systems for quantitative analysis and risk monitoring. Visit my [CKSTUDIO website](https://www.chuankangkk.top/) to learn more, or email me to discuss a project.
 
 ### Areas of practice
 
@@ -146,7 +147,8 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 **Technical Collaboration**
 
-<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://img.shields.io/badge/Email-2040168455%40qq.com-8B5CF6?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email: 2040168455@qq.com" /></a>
+<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="./assets/buttons/mail-en.svg" width="160" height="40" alt="Email me" /></a><br/>
+[2040168455@qq.com](mailto:2040168455@qq.com)
 
 
 <sub>For project inquiries, technical questions or collaboration, please reach out by email.</sub>
