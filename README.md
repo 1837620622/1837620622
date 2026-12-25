@@ -8,7 +8,7 @@
 
 **软件开发 · 嵌入式系统 · 工程仿真 · 金融量化**
 
-<a href="https://www.chuankangkk.top/"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-web-zh.svg" alt="个人官网" /></a> &nbsp; <a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-mail-zh.svg" alt="邮件合作" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-code-zh.svg" alt="公开仓库" /></a>
+<a href="https://www.chuankangkk.top/"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-web-zh.svg" alt="个人官网" /></a> &nbsp; <a href="mailto:cknb888@gmail.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-mail-zh.svg" alt="邮件合作" /></a> &nbsp; <a href="https://github.com/1837620622?tab=repositories"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-code-zh.svg" alt="公开仓库" /></a>
 
 <br/>
 
@@ -148,8 +148,8 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 **技术交流 · 项目合作**
 
-<a href="mailto:2040168455@qq.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-mail-zh.svg" alt="邮件合作" /></a><br/>
-[2040168455@qq.com](mailto:2040168455@qq.com)
+<a href="mailto:cknb888@gmail.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@7e124ccceb289be33df3129b877044918faf25c6/assets/buttons/flat-mail-zh.svg" alt="邮件合作" /></a><br/>
+[cknb888@gmail.com](mailto:cknb888@gmail.com)
 
 项目需求、技术问题或联合开发，欢迎通过邮件联系。<br/>
 
