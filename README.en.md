@@ -2,7 +2,7 @@
 
 <a href="https://github.com/1837620622"><img src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-13A6D7?style=flat-square&amp;logo=googletranslate&amp;logoColor=white&amp;label=" alt="简体中文" /></a>
 
-<img src="./assets/profile-typing-en.svg" width="100%" alt="Hi, I’m Chuankang KK! · Independent Developer · Engineering &amp; Software" />
+<img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@92680651dae101e5cc8470aa80fe6a941aaf007c/assets/profile-typing-en.svg" width="100%" alt="Hi, I’m Chuankang KK! · Independent Developer · Engineering &amp; Software" />
 
 ### Chuankang KK · Independent Developer
 
