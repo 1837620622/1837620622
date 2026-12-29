@@ -49,7 +49,7 @@ I also work across disciplines. Examples include embedded data acquisition and m
 | Project | Focus | Key capabilities |
 |:---|:---|:---|
 | [**PSASP Powerflow**](https://github.com/1837620622/psasp-powerflow-skill) | Power systems | Power flow and operating-case checks, native result and drawing validation, CLI / MCP / Python |
-| [**AD & PSIM Skill**](https://github.com/1837620622/ad-and-psim-skill) | Electronics | Editable schematics, PSIM model construction and native simulation |
+| [**AD-PSIM-PCB**](https://github.com/1837620622/ad-psim-pcb) | Electronics / PCB | AD/KiCad schematics & 12-dim PCB review, PSIM sim & thermal sweep, CLI-first / MCP |
 | [**SCIA Engineer Skills**](https://github.com/1837620622/scia-engineer-skills) | Structural analysis | SAF model exchange, load and geometry checks |
 | [**Vensim System Dynamics Skill**](https://github.com/1837620622/vensim-system-dynamics-skill) | System dynamics | Model building, scenario simulation and sensitivity analysis |
 | [**Arena Agent CN**](https://github.com/1837620622/arena-agent-cn) | Discrete-event simulation | Native modeling, scenario comparison and report extraction |

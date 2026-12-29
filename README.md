@@ -50,7 +50,7 @@
 | 项目 | 方向 | 核心能力 |
 |:---|:---|:---|
 | [**PSASP Powerflow**](https://github.com/1837620622/psasp-powerflow-skill) | 电力系统 | 潮流及工况核对，原生结果与图纸验证，CLI / MCP / Python |
-| [**AD & PSIM Skill**](https://github.com/1837620622/ad-and-psim-skill) | 电子电路 | 可编辑原理图、PSIM 模型构建与原生仿真 |
+| [**AD-PSIM-PCB**](https://github.com/1837620622/ad-psim-pcb) | 电子电路 / PCB | AD/KiCad 原理图与 12 维审板、PSIM 仿真及热损扫频，CLI-First / MCP |
 | [**SCIA Engineer Skills**](https://github.com/1837620622/scia-engineer-skills) | 结构分析 | SAF 模型交换、荷载与几何预检 |
 | [**Vensim System Dynamics Skill**](https://github.com/1837620622/vensim-system-dynamics-skill) | 系统动力学 | 模型构建、情景仿真及敏感性分析 |
 | [**Arena Agent CN**](https://github.com/1837620622/arena-agent-cn) | 离散事件仿真 | 原生建模、方案比较、报表读取 |
