@@ -8,14 +8,14 @@
 
 给 AI 编程助手（Claude Code、Codex、Cursor 等）用的 skill，一个仓库对应一套工程软件。
 
-| 项目 | 做什么 | 适用软件 | 版本 |
-|:---|:---|:---|:---:|
-| [ad-psim-pcb](https://github.com/1837620622/ad-psim-pcb) | Altium/KiCad 原理图建模与审图，高压电源 PCB 审板，PSIM 建模与波形审阅 | Altium Designer、KiCad、PSIM | [![版本](https://img.shields.io/github/v/release/1837620622/ad-psim-pcb?style=flat-square&label=)](https://github.com/1837620622/ad-psim-pcb/releases) |
-| [psasp-powerflow-skill](https://github.com/1837620622/psasp-powerflow-skill) | 查潮流、跑批量工况、核对导出表，结果整理成三线表 Word、Excel 和 LaTeX | PSASP 7.4.1 | [![版本](https://img.shields.io/github/v/release/1837620622/psasp-powerflow-skill?style=flat-square&label=)](https://github.com/1837620622/psasp-powerflow-skill/releases) |
-| [arena-agent-cn](https://github.com/1837620622/arena-agent-cn) | 建模、批量仿真、方案比较，读报表导出 CSV，截取导图和动画帧 | Rockwell Arena 14/16 | [![版本](https://img.shields.io/github/v/release/1837620622/arena-agent-cn?style=flat-square&label=)](https://github.com/1837620622/arena-agent-cn/releases) |
-| [scia-engineer-skills](https://github.com/1837620622/scia-engineer-skills) | 把图纸参数写成 YAML，用 Python 生成 SAF 结构模型、校验报告和预览图 | SCIA Engineer | [![版本](https://img.shields.io/github/v/release/1837620622/scia-engineer-skills?style=flat-square&label=)](https://github.com/1837620622/scia-engineer-skills/releases) |
-| [vensim-system-dynamics-skill](https://github.com/1837620622/vensim-system-dynamics-skill) | 生成和排版 .mdl 存量流量图，核对极性与反馈回路，跑仿真、情景和敏感性分析 | Vensim | [![版本](https://img.shields.io/github/v/release/1837620622/vensim-system-dynamics-skill?style=flat-square&label=)](https://github.com/1837620622/vensim-system-dynamics-skill/releases) |
-| [mathematica-skill](https://github.com/1837620622/mathematica-skill) | 调用 Wolfram 内核计算，生成可执行的 .nb 笔记本，导出图形并独立复算 | Mathematica | [![版本](https://img.shields.io/github/v/release/1837620622/mathematica-skill?style=flat-square&label=)](https://github.com/1837620622/mathematica-skill/releases) |
+| 项目 | 做什么 | 适用软件 |
+|:---|:---|:---|
+| [ad-psim-pcb](https://github.com/1837620622/ad-psim-pcb)<br>[![版本](https://img.shields.io/github/v/release/1837620622/ad-psim-pcb?style=flat-square&label=)](https://github.com/1837620622/ad-psim-pcb/releases) | Altium/KiCad 原理图建模与审图，高压电源 PCB 审板，PSIM 建模与波形审阅 | Altium Designer、KiCad、PSIM |
+| [psasp-powerflow-skill](https://github.com/1837620622/psasp-powerflow-skill)<br>[![版本](https://img.shields.io/github/v/release/1837620622/psasp-powerflow-skill?style=flat-square&label=)](https://github.com/1837620622/psasp-powerflow-skill/releases) | 查潮流、跑批量工况、核对导出表，结果整理成三线表 Word、Excel 和 LaTeX | PSASP 7.4.1 |
+| [arena-agent-cn](https://github.com/1837620622/arena-agent-cn)<br>[![版本](https://img.shields.io/github/v/release/1837620622/arena-agent-cn?style=flat-square&label=)](https://github.com/1837620622/arena-agent-cn/releases) | 建模、批量仿真、方案比较，读报表导出 CSV，截取导图和动画帧 | Rockwell Arena 14/16 |
+| [scia-engineer-skills](https://github.com/1837620622/scia-engineer-skills)<br>[![版本](https://img.shields.io/github/v/release/1837620622/scia-engineer-skills?style=flat-square&label=)](https://github.com/1837620622/scia-engineer-skills/releases) | 把图纸参数写成 YAML，用 Python 生成 SAF 结构模型、校验报告和预览图 | SCIA Engineer |
+| [vensim-system-dynamics-skill](https://github.com/1837620622/vensim-system-dynamics-skill)<br>[![版本](https://img.shields.io/github/v/release/1837620622/vensim-system-dynamics-skill?style=flat-square&label=)](https://github.com/1837620622/vensim-system-dynamics-skill/releases) | 生成和排版 .mdl 存量流量图，核对极性与反馈回路，跑仿真、情景和敏感性分析 | Vensim |
+| [mathematica-skill](https://github.com/1837620622/mathematica-skill)<br>[![版本](https://img.shields.io/github/v/release/1837620622/mathematica-skill?style=flat-square&label=)](https://github.com/1837620622/mathematica-skill/releases) | 调用 Wolfram 内核计算，生成可执行的 .nb 笔记本，导出图形并独立复算 | Mathematica |
 
 授权：arena-agent-cn 和 mathematica-skill 为 MIT；scia-engineer-skills 和 vensim-system-dynamics-skill 免费仅限非商用；ad-psim-pcb 和 psasp-powerflow-skill 为专有授权，不是开源项目。使用前先看各仓库的 LICENSE。
 
