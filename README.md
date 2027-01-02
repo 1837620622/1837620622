@@ -16,60 +16,58 @@
 
 ## 关于我
 
-我是传康Kk，工科背景，个人开发者。2015 年开始编程，早期主要做网站前后端开发，后来逐步涉足嵌入式系统、大语言模型应用与后训练、工程仿真和科研计算。目前也参与企业的金融量化与风险监测相关技术合作，主要方向包括数据分析、风险建模和软件开发。除此之外，我也从事材料制造、商业分析等跨学科技术工作。
+2015 年开始编程，从网站前后端做起，后来做嵌入式、工程仿真和金融数据。习惯把重复劳动写成脚本和工具：能自动化的就自动化，能开源的就开源。有开发或技术合作需求，邮箱在页面底部。
 
-从需求、建模和代码实现到运行验证，我会根据项目选择合适的工具。个人、研究人员和企业有开发或者技术合作需求，都可以通过邮箱联系我。
+## 在做的方向
 
-不同专业的技术也可以一起用。例如，嵌入式设备与软件界面结合做数据采集和监测，工程仿真与自动化结合做参数分析，金融数据与软件系统结合做量化分析和风险监测。想进一步了解我的工作，可以先访问[个人官网 CKSTUDIO](https://www.chuankangkk.top/)，也可以发邮件沟通项目。
-
-### 专业方向
-
-| 方向 | 技术内容 |
+| 方向 | 解决什么问题 |
 |:---|:---|
-| 软件与 AI | 全栈开发、桌面与移动应用、数据系统、智能体、机器学习、计算机视觉、自然语言处理 |
-| 嵌入式与自动化 | 单片机、PLC、物联网、传感器、工业通信、控制算法、机器人 |
-| 工程与制造 | 机械与结构、电力系统、电力电子、流体与传热、材料成形、铸造、加工工艺、CAD/CAE |
-| 金融与量化 | 经济计量、资产定价、时间序列、财务分析、估值、风险建模、策略研究与回测 |
-| 商科与社会科学 | 市场与行业研究、管理分析、问卷设计、统计建模、结构方程模型、商业计划分析 |
-| 数据科学与科研 | 数据清洗、统计推断、数学建模、优化算法、生物信息学及非临床研究数据分析 |
-| 地理、环境与能源 | GIS 与遥感、水文环境、碳排放核算、能源系统优化、建筑能耗 |
-| 国际学习与技术文书 | 中英文专业沟通、课程知识辅导、研究方法讲解、技术报告、图表与演示、语言编辑 |
+| 工业仿真 Skill | 给 Altium、PSASP、Vensim、Arena、SCIA、Mathematica 这些工程软件写 AI 编程助手能直接用的操作规范和 CLI，把建模、审图、跑仿真变成可复现的脚本流程 |
+| 桌面与系统工具 | 自己日常会用到的小工具：macOS 电池管理、Windows 商店修复、AI 工具缓存清理，修好就开源 |
+| 硬件与网页服务 | 工业扭矩扳手的 Android 端；基金估值、行情监控这类部署在 Cloudflare Workers 上的小服务 |
 
-<sub>合作以真实数据、合法授权和合规用途为前提。金融方向仅提供研究、数据分析和软件开发，不提供投资建议、代客交易或资金管理。学习与研究支持遵守院校学术诚信规定，不代替他人完成考核。受监管或涉及安全的实际应用须由具备相应资质的专业人员审核。</sub>
+## 开源项目
 
-## 工程项目
+### 工业仿真 Skill
 
-<table>
-<thead><tr><th width="31%">项目</th><th width="18%">方向</th><th width="51%">核心能力</th></tr></thead>
-<tbody>
-<tr><td width="31%"><a href="https://github.com/1837620622/psasp-powerflow-skill"><strong>PSASP Powerflow</strong></a></td><td width="18%">电力系统</td><td width="51%">潮流及工况核对，原生结果与图纸验证，CLI / MCP / Python</td></tr>
-<tr><td width="31%"><a href="https://github.com/1837620622/ad-psim-pcb"><strong>AD-PSIM-PCB</strong></a></td><td width="18%">电子电路 / PCB</td><td width="51%">AD/KiCad 原理图与 12 维审板、PSIM 仿真及热损扫频，CLI-First / MCP</td></tr>
-<tr><td width="31%"><a href="https://github.com/1837620622/scia-engineer-skills"><strong>SCIA Engineer Skills</strong></a></td><td width="18%">结构分析</td><td width="51%">SAF 模型交换、荷载与几何预检</td></tr>
-<tr><td width="31%"><a href="https://github.com/1837620622/vensim-system-dynamics-skill"><strong>Vensim System Dynamics Skill</strong></a></td><td width="18%">系统动力学</td><td width="51%">模型构建、情景仿真及敏感性分析</td></tr>
-<tr><td width="31%"><a href="https://github.com/1837620622/arena-agent-cn"><strong>Arena Agent CN</strong></a></td><td width="18%">离散事件仿真</td><td width="51%">原生建模、方案比较、报表读取</td></tr>
-<tr><td width="31%"><a href="https://github.com/1837620622/mathematica-skill"><strong>Mathematica Skill</strong></a></td><td width="18%">科学计算</td><td width="51%">Wolfram Language 自动化、原生出图与独立复算</td></tr>
-</tbody>
-</table>
+一个仓库对应一个软件，给 Claude Code、Codex、Cursor 这类 AI 编程助手用。
 
+| 项目 | 用途 |
+|:---|:---|
+| [**psasp-powerflow-skill**](https://github.com/1837620622/psasp-powerflow-skill) | PSASP 潮流、短路计算与继电保护整定，结果整理成三线表和整定计算书 |
+| [**ad-psim-pcb**](https://github.com/1837620622/ad-psim-pcb) | Altium / KiCad 原理图与 PCB 审板，PSIM 建模与波形审阅 |
+| [**vensim-system-dynamics-skill**](https://github.com/1837620622/vensim-system-dynamics-skill) | Vensim 系统动力学：.mdl 建模排版、仿真、情景与敏感性分析 |
+| [**arena-agent-cn**](https://github.com/1837620622/arena-agent-cn) | Rockwell Arena 离散事件仿真：建模、批量方案比较、报表导出 |
+| [**scia-engineer-skills**](https://github.com/1837620622/scia-engineer-skills) | SCIA Engineer：图纸参数写成 YAML，生成 SAF 结构模型与校验报告 |
+| [**mathematica-skill**](https://github.com/1837620622/mathematica-skill) | 调 Wolfram 内核算数，生成可执行的 .nb 笔记本并独立复算 |
 
-> 各项目的实际兼容范围、授权条件与验证记录，以对应仓库说明为准。
+### 桌面与系统工具
 
-## 软件与数据
+| 项目 | 用途 |
+|:---|:---|
+| [**MacFullBar**](https://github.com/1837620622/MacFullBar) | macOS 菜单栏电池充电上限，按时段停充和补满，只停充不放电 |
+| [**Microsoft<wbr/>Store<wbr/>Repair<wbr/>Tool**](https://github.com/1837620622/MicrosoftStoreRepairTool) | Windows 应用商店修复：更新卡 0%、0x80073CF0 这类报错一键处理 |
+| [**gemini-in-chrome-toolkit**](https://github.com/1837620622/gemini-in-chrome-toolkit) | Chrome 里 Gemini 按钮消失、警告报错的跨平台修复工具 |
+| [**devin-tools**](https://github.com/1837620622/devin-tools) | macOS 与 Windows 上的 AI 工具、浏览器缓存清理 |
+| [**ip-quality-check**](https://github.com/1837620622/ip-quality-check) | 终端里的 IP 质量检测：多数据源、流媒体解锁、浏览器指纹 |
 
-<table width="100%">
-<thead><tr><th width="45%">项目</th><th width="55%">说明</th></tr></thead>
-<tbody>
-<tr><td width="45%"><a href="https://github.com/1837620622/MacFullBar"><strong>MacFullBar</strong></a></td><td width="55%">macOS 电池充电管理</td></tr>
-<tr><td width="45%"><a href="https://github.com/1837620622/MicrosoftStoreRepairTool"><strong>Microsoft Store Repair Tool</strong></a></td><td width="55%">Windows 应用商店故障排查</td></tr>
-<tr><td width="45%"><a href="https://github.com/1837620622/fund-cn"><strong>Fund CN</strong></a> · <a href="https://github.com/1837620622/CK-find"><strong>CK-find</strong></a></td><td width="55%">覆盖多个市场的基金估值与行情展示</td></tr>
-<tr><td width="45%"><a href="https://github.com/1837620622/Gold-Price-Quantitative-Monitoring-System"><strong>Gold Monitor</strong></a></td><td width="55%">黄金价格监控与量化分析</td></tr>
-<tr><td width="45%"><a href="https://github.com/1837620622/ckstudio"><strong>CK Studio</strong></a></td><td width="55%">个人技术作品集</td></tr>
-<tr><td width="45%"><a href="https://github.com/1837620622/free-vps"><strong>Free VPS</strong></a></td><td width="55%">云计算及容器服务资料整理</td></tr>
-</tbody>
-</table>
+### 网页与数据服务
 
+| 项目 | 用途 |
+|:---|:---|
+| [**fund-cn**](https://github.com/1837620622/fund-cn) · [**CK-find**](https://github.com/1837620622/CK-find) | 基金盘中估值、涨跌排行，部署在 Cloudflare Workers |
+| [**Gold-Price-Quantitative-Monitoring-System**](https://github.com/1837620622/Gold-Price-Quantitative-Monitoring-System) | 黄金价格实时监控与均线分析，接 DeepSeek 生成行情解读 |
+| [**trump-tweet-monitor**](https://github.com/1837620622/trump-tweet-monitor) | Truth Social 帖子监控与推送 |
+| [**cloudflare-bypass-2026**](https://github.com/1837620622/cloudflare-bypass-2026) | Cloudflare Turnstile 绕过工具，基于 SeleniumBase UC Mode |
+| [**ckstudio**](https://github.com/1837620622/ckstudio) | 个人网站 www.chuankangkk.top 的源码 |
+| [**ck_playh5**](https://github.com/1837620622/ck_playh5) | 自制 H5 小游戏 |
+| [**free-vps**](https://github.com/1837620622/free-vps) · [**free-ssh**](https://github.com/1837620622/free-ssh) | 免费 VPS / 容器 / SSH 服务资料整理 |
 
-<sub>金融数据和分析工具仅供信息参考，不构成投资建议。</sub>
+### 硬件
+
+| 项目 | 用途 |
+|:---|:---|
+| [**wifi-wrench-android**](https://github.com/1837620622/wifi-wrench-android) | 工业 Wi-Fi 扭矩扳手的 Android 端：实时扭矩曲线、远程控制、带图表的 Excel 导出 |
 
 ## 技术栈
 
@@ -105,23 +103,6 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 </div>
 
-| 专业领域 | 工具与技术方向 |
-|:---|:---|
-| 机械、结构与多物理 | ANSYS · SolidWorks · Abaqus · COMSOL · SCIA Engineer · CAD/CAE · FEA · CFD |
-| 材料与先进制造 | ProCAST · MAGMA · Flow-3D CAST · DEFORM · JMatPro · Simufact · Moldflow · Materials Studio · LAMMPS |
-| 电气与电子 | PSASP · PSIM · PLECS · LTspice · PSCAD · PowerFactory · PSS/E · ETAP · Altium Designer · KiCad · Proteus |
-| 工业控制与机器人 | TIA Portal · GX Works · WinCC · ROS · MATLAB/Simulink · PID · MPC · LQR · 系统辨识 |
-| 系统仿真与运筹 | Vensim · Ventsim DESIGN · Arena · Simio · AnyLogic · FlexSim · Gurobi · CPLEX · Pyomo |
-| 金融与经济 | Stata · R · Python · Excel · Panel Data · DID · GARCH · Volatility · Backtesting · Valuation |
-| 商业与问卷统计 | SPSS · AMOS · Mplus · SmartPLS · R · EFA/CFA · SEM · PROCESS · Industry Research |
-| AI 与数据科学 | PyTorch · TensorFlow · scikit-learn · XGBoost · OpenCV · YOLO · Transformers · RAG · Data Visualization |
-| GIS、环境与能源 | ArcGIS Pro · QGIS · ENVI · Google Earth Engine · SWAT · EnergyPlus · HOMER · OpenLCA |
-| 生物信息与研究分析 | R/Bioconductor · DESeq2 · Seurat · Survival Analysis · Research Data Processing |
-| 文档与技术交流 | LaTeX · Markdown · Microsoft Office · Origin · Technical Writing · Bilingual Editing · Research Visualization |
-| 自动化与交付 | API Integration · GUI Automation · CI/CD · Native Tooling · Testing · Reproducible Workflows |
-
-<sub>具体项目的工具版本、许可、技术边界与交付范围以双方确认的需求为准。</sub>
-
 ## GitHub 记录
 
 <div align="center">
@@ -142,7 +123,7 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 ---
 
-## 联系方式
+## 联系
 
 <div align="center">
 
@@ -151,6 +132,8 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 <a href="mailto:chuankangkk1@gmail.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@1248bce8a88538fb201f7369f5ff532e67811edb/assets/buttons/flat-mail-zh.svg" alt="邮件合作" /></a><br/>
 [chuankangkk1@gmail.com](mailto:chuankangkk1@gmail.com)
 
-项目需求、技术问题或联合开发，欢迎通过邮件联系。<br/>
+项目需求、技术问题或联合开发，直接发邮件。
+
+<sub>合作以真实数据、合法授权和合规用途为前提。金融方向仅提供研究、数据分析和软件开发，不提供投资建议、代客交易或资金管理。受监管或涉及安全的实际应用须由具备相应资质的专业人员审核。</sub>
 
 </div>

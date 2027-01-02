@@ -16,63 +16,60 @@
 
 ## About
 
-I'm Chuankang KK, an independent developer with an engineering background. I started programming in 2015, initially focusing on front-end and back-end web development. My work has since expanded into embedded systems, large language model applications and post-training, engineering simulation, and scientific computing. I also collaborate with companies on technical projects involving quantitative finance and risk monitoring, focusing on data analysis, risk modelling, and software development. My work also covers materials and manufacturing, business analytics, and other interdisciplinary applications.
+I started programming in 2015 with front-end and back-end web work, then moved into embedded systems, engineering simulation and financial data. I tend to turn repeated work into scripts and tools: automate what can be automated, open-source what is worth sharing. For development or technical collaboration, my email is at the bottom of this page.
 
-From requirements and modeling to implementation and testing, I choose tools to suit the project. I'm available by email for development and technical collaboration with individuals, researchers and businesses.
+## What I work on
 
-I also work across disciplines. Examples include embedded data acquisition and monitoring interfaces, automated engineering simulations and parameter studies, and financial data systems for quantitative analysis and risk monitoring. Visit my [CKSTUDIO website](https://www.chuankangkk.top/) to learn more, or email me to discuss a project.
-
-### Areas of practice
-
-| Focus | Scope |
+| Focus | What it solves |
 |:---|:---|
-| Software &amp; AI | Full-stack, desktop and mobile applications, data systems, AI agents, machine learning, computer vision and natural language processing |
-| Embedded &amp; Automation | Microcontrollers, PLCs, IoT, sensors, industrial communications, control algorithms and robotics |
-| Engineering &amp; Manufacturing | Mechanical and structural engineering, power systems, power electronics, fluid flow and heat transfer, material forming, casting, machining, CAD/CAE |
-| Finance &amp; Quantitative Research | Econometrics, asset pricing, time series, financial analysis, valuation, risk modeling, strategy research and backtesting |
-| Business &amp; Social Science | Market and industry research, management analysis, survey design, statistical modeling, structural equation modeling and business plan analysis |
-| Data &amp; Scientific Research | Data cleaning, statistical inference, mathematical modeling, optimization, bioinformatics and non-clinical research analytics |
-| GIS, Environment &amp; Energy | GIS and remote sensing, hydrology and environmental modeling, carbon accounting, energy system optimization and building energy use |
-| International Learning &amp; Documentation | Bilingual technical communication, subject tutoring, research methods guidance, technical reports, charts and presentations, language editing |
+| Engineering simulation skills | Operation guides and CLIs that let AI coding agents drive Altium, PSASP, Vensim, Arena, SCIA and Mathematica, so modelling, review and simulation become reproducible script workflows |
+| Desktop and system tools | Small tools I use daily: macOS battery management, Windows Store repair, AI tool cache cleanup — fixed, then open-sourced |
+| Hardware and web services | The Android app for an industrial Wi-Fi torque wrench; small services such as fund valuation and market monitoring deployed on Cloudflare Workers |
 
+## Open source
 
-<sub>All work must be lawful, authorized and based on genuine data. Financial work is limited to research, data analysis and software development; I do not provide investment advice, trade on clients' behalf or manage funds. Educational and research support follows institutional academic integrity rules and does not include completing assessments for others. Regulated or safety-critical applications require review by appropriately qualified professionals.</sub>
+### Engineering simulation skills
 
-## Engineering
+One repository per tool, written for Claude Code, Codex, Cursor and other AI coding agents.
 
-<table>
-<thead><tr><th width="31%">Project</th><th width="18%">Focus</th><th width="51%">Key capabilities</th></tr></thead>
-<tbody>
-<tr><td width="31%"><a href="https://github.com/1837620622/psasp-powerflow-skill"><strong>PSASP Powerflow</strong></a></td><td width="18%">Power systems</td><td width="51%">Power flow and operating-case checks, native result and drawing validation, CLI / MCP / Python</td></tr>
-<tr><td width="31%"><a href="https://github.com/1837620622/ad-psim-pcb"><strong>AD-PSIM-PCB</strong></a></td><td width="18%">Electronics / PCB</td><td width="51%">AD/KiCad schematics &amp; 12-dim PCB review, PSIM sim &amp; thermal sweep, CLI-first / MCP</td></tr>
-<tr><td width="31%"><a href="https://github.com/1837620622/scia-engineer-skills"><strong>SCIA Engineer Skills</strong></a></td><td width="18%">Structural analysis</td><td width="51%">SAF model exchange, load and geometry checks</td></tr>
-<tr><td width="31%"><a href="https://github.com/1837620622/vensim-system-dynamics-skill"><strong>Vensim System Dynamics Skill</strong></a></td><td width="18%">System dynamics</td><td width="51%">Model building, scenario simulation and sensitivity analysis</td></tr>
-<tr><td width="31%"><a href="https://github.com/1837620622/arena-agent-cn"><strong>Arena Agent CN</strong></a></td><td width="18%">Discrete-event simulation</td><td width="51%">Native modeling, scenario comparison and report extraction</td></tr>
-<tr><td width="31%"><a href="https://github.com/1837620622/mathematica-skill"><strong>Mathematica Skill</strong></a></td><td width="18%">Scientific computing</td><td width="51%">Wolfram Language automation, native plots and independent recalculation</td></tr>
-</tbody>
-</table>
+| Project | What it does |
+|:---|:---|
+| [**psasp-powerflow-skill**](https://github.com/1837620622/psasp-powerflow-skill) | PSASP power flow, short-circuit and relay protection settings, with three-line tables and setting reports |
+| [**ad-psim-pcb**](https://github.com/1837620622/ad-psim-pcb) | Altium / KiCad schematic and PCB review, PSIM modelling and waveform review |
+| [**vensim-system-dynamics-skill**](https://github.com/1837620622/vensim-system-dynamics-skill) | Vensim system dynamics: .mdl building and layout, simulation, scenarios and sensitivity analysis |
+| [**arena-agent-cn**](https://github.com/1837620622/arena-agent-cn) | Rockwell Arena discrete-event simulation: modelling, batch scenario comparison, report export |
+| [**scia-engineer-skills**](https://github.com/1837620622/scia-engineer-skills) | SCIA Engineer: drawing parameters as YAML, generating SAF structural models and check reports |
+| [**mathematica-skill**](https://github.com/1837620622/mathematica-skill) | Wolfram kernel computation, executable .nb notebooks and independent re-computation |
 
+### Desktop and system tools
 
-> See each repository for supported versions, licensing terms and validation records.
+| Project | What it does |
+|:---|:---|
+| [**MacFullBar**](https://github.com/1837620622/MacFullBar) | macOS menu-bar charge limit, scheduled charging stops and top-ups; stops charging only, never discharges |
+| [**Microsoft<wbr/>Store<wbr/>Repair<wbr/>Tool**](https://github.com/1837620622/MicrosoftStoreRepairTool) | Windows Store repair: update stalls at 0%, 0x80073CF0 and similar errors, fixed in one run |
+| [**gemini-in-chrome-toolkit**](https://github.com/1837620622/gemini-in-chrome-toolkit) | Cross-platform fixer for a missing Gemini button and related warnings in Chrome |
+| [**devin-tools**](https://github.com/1837620622/devin-tools) | AI tool and browser cache cleanup on macOS and Windows |
+| [**ip-quality-check**](https://github.com/1837620622/ip-quality-check) | Terminal IP quality checks: multiple data sources, streaming unlock, browser fingerprint |
 
-## Applications
+### Web and data services
 
-<table width="100%">
-<thead><tr><th width="45%">Project</th><th width="55%">Description</th></tr></thead>
-<tbody>
-<tr><td width="45%"><a href="https://github.com/1837620622/MacFullBar"><strong>MacFullBar</strong></a></td><td width="55%">macOS battery charging management</td></tr>
-<tr><td width="45%"><a href="https://github.com/1837620622/MicrosoftStoreRepairTool"><strong>Microsoft Store Repair Tool</strong></a></td><td width="55%">Windows Store troubleshooting</td></tr>
-<tr><td width="45%"><a href="https://github.com/1837620622/fund-cn"><strong>Fund CN</strong></a> · <a href="https://github.com/1837620622/CK-find"><strong>CK-find</strong></a></td><td width="55%">Fund valuation and market data across markets</td></tr>
-<tr><td width="45%"><a href="https://github.com/1837620622/Gold-Price-Quantitative-Monitoring-System"><strong>Gold Monitor</strong></a></td><td width="55%">Gold price monitoring and quantitative analysis</td></tr>
-<tr><td width="45%"><a href="https://github.com/1837620622/ckstudio"><strong>CK Studio</strong></a></td><td width="55%">Personal technical portfolio</td></tr>
-<tr><td width="45%"><a href="https://github.com/1837620622/free-vps"><strong>Free VPS</strong></a></td><td width="55%">Cloud computing and container service resources</td></tr>
-</tbody>
-</table>
+| Project | What it does |
+|:---|:---|
+| [**fund-cn**](https://github.com/1837620622/fund-cn) · [**CK-find**](https://github.com/1837620622/CK-find) | Intraday fund valuation and rankings, deployed on Cloudflare Workers |
+| [**Gold-Price-Quantitative-Monitoring-System**](https://github.com/1837620622/Gold-Price-Quantitative-Monitoring-System) | Real-time gold price monitoring with moving-average analysis and DeepSeek market notes |
+| [**trump-tweet-monitor**](https://github.com/1837620622/trump-tweet-monitor) | Truth Social post monitoring and push notifications |
+| [**cloudflare-bypass-2026**](https://github.com/1837620622/cloudflare-bypass-2026) | Cloudflare Turnstile bypass tool based on SeleniumBase UC Mode |
+| [**ckstudio**](https://github.com/1837620622/ckstudio) | Source of my website www.chuankangkk.top |
+| [**ck_playh5**](https://github.com/1837620622/ck_playh5) | Self-made H5 games |
+| [**free-vps**](https://github.com/1837620622/free-vps) · [**free-ssh**](https://github.com/1837620622/free-ssh) | Free VPS / container / SSH service resources |
 
+### Hardware
 
-<sub>Financial data and analysis tools are for informational purposes only, not investment advice.</sub>
+| Project | What it does |
+|:---|:---|
+| [**wifi-wrench-android**](https://github.com/1837620622/wifi-wrench-android) | Android app for an industrial Wi-Fi torque wrench: live torque curves, remote control, Excel export with charts |
 
-## Tech Stack
+## Tech stack
 
 <div align="center">
 
@@ -106,23 +103,6 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 
 </div>
 
-| Domain | Tools &amp; Methods |
-|:---|:---|
-| Mechanical &amp; CAE | ANSYS · SolidWorks · Abaqus · COMSOL · SCIA Engineer · CAD/CAE · FEA · CFD |
-| Materials &amp; Manufacturing | ProCAST · MAGMA · Flow-3D CAST · DEFORM · JMatPro · Simufact · Moldflow · Materials Studio · LAMMPS |
-| Electrical &amp; Electronics | PSASP · PSIM · PLECS · LTspice · PSCAD · PowerFactory · PSS/E · ETAP · Altium Designer · KiCad · Proteus |
-| Industrial Control | TIA Portal · GX Works · WinCC · ROS · MATLAB/Simulink · PID · MPC · LQR · system identification |
-| Simulation &amp; OR | Vensim · Ventsim DESIGN · Arena · Simio · AnyLogic · FlexSim · Gurobi · CPLEX · Pyomo |
-| Finance &amp; Econometrics | Stata · R · Python · Excel · Panel Data · DID · GARCH · Volatility · Backtesting · Valuation |
-| Business &amp; Statistical Analysis | SPSS · AMOS · Mplus · SmartPLS · R · EFA/CFA · SEM · PROCESS · Industry Research |
-| AI &amp; Data Science | PyTorch · TensorFlow · scikit-learn · XGBoost · OpenCV · YOLO · Transformers · RAG · Data Visualization |
-| GIS &amp; Energy | ArcGIS Pro · QGIS · ENVI · Google Earth Engine · SWAT · EnergyPlus · HOMER · OpenLCA |
-| Bioinformatics &amp; Research Data | R/Bioconductor · DESeq2 · Seurat · Survival Analysis · Research Data Processing |
-| Documentation | LaTeX · Markdown · Microsoft Office · Origin · Technical Writing · Bilingual Editing · Research Visualization |
-| Automation | API Integration · GUI Automation · CI/CD · Native Tooling · Testing · Reproducible Workflows |
-
-<sub>Tool versions, licenses, technical scope and deliverables are agreed individually for each project.</sub>
-
 ## Activity
 
 <div align="center">
@@ -152,7 +132,8 @@ MATLAB · Simulink · Mathematica · Maple · NumPy · Pandas · SciPy · Jupyte
 <a href="mailto:chuankangkk1@gmail.com?subject=Project%20Collaboration"><img src="https://cdn.jsdelivr.net/gh/1837620622/1837620622@1248bce8a88538fb201f7369f5ff532e67811edb/assets/buttons/flat-mail-en.svg" alt="Email me" /></a><br/>
 [chuankangkk1@gmail.com](mailto:chuankangkk1@gmail.com)
 
+For project inquiries, technical questions or collaboration, just email me.
 
-<sub>For project inquiries, technical questions or collaboration, please reach out by email.</sub>
+<sub>All work must be lawful, authorized and based on genuine data. Financial work is limited to research, data analysis and software development; I do not provide investment advice, trade on clients' behalf or manage funds. Regulated or safety-critical applications require review by appropriately qualified professionals.</sub>
 
 </div>
